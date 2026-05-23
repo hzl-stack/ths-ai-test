@@ -14,6 +14,8 @@ class SystemConfig:
 
 @dataclass
 class PathsConfig:
+    source_data: str = "source-data"
+    logs: str = "logs"
     data_raw: str = "data/raw"
     data_processed: str = "data/processed"
     output: str = "output"
@@ -132,6 +134,8 @@ class Config:
                 'language': self.system.language
             },
             'paths': {
+                'source_data': self.paths.source_data,
+                'logs': self.paths.logs,
                 'data_raw': self.paths.data_raw,
                 'data_processed': self.paths.data_processed,
                 'output': self.paths.output,

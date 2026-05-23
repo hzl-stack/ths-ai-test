@@ -1,9 +1,14 @@
 import json
 import os
 import logging
+import sys
 from datetime import datetime
 from typing import Any, Dict, List
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
+from config import config
 
 def setup_logging(name: str = "ai-news-crawler") -> logging.Logger:
     """配置日志记录"""
@@ -19,8 +24,11 @@ def setup_logging(name: str = "ai-news-crawler") -> logging.Logger:
         console_handler.setFormatter(formatter)
         logger.addHandler(console_handler)
         
+        logs_dir = Path(config.paths.logs)
+        logs_dir.mkdir(parents=True, exist_ok=True)
+        
         file_handler = logging.FileHandler(
-            f'{name}.log',
+            logs_dir / f'{name}.log',
             encoding='utf-8'
         )
         file_handler.setFormatter(formatter)
@@ -102,6 +110,11 @@ def get_raw_data_path(source_name: str, base_path: str = "data/raw") -> str:
     """获取原始数据保存路径"""
     filename = get_data_filename(source_name)
     return os.path.join(base_path, filename)
+
+def get_source_data_path(source_name: str) -> str:
+    """获取原始抓取数据保存路径"""
+    filename = get_data_filename(source_name)
+    return os.path.join(config.paths.source_data, filename)
 
 def deduplicate_by_title(items: List[Dict[str, Any]], threshold: float = 0.85) -> List[Dict[str, Any]]:
     """根据标题去重"""

@@ -1,0 +1,7 @@
+2026-05-23 13:59:47,216 - cleaner - INFO - 开始清洗所有数据
+2026-05-23 13:59:47,216 - cleaner - INFO - 处理文件: hacker_news_20260523_134339.json
+2026-05-23 13:59:47,218 - cleaner - INFO - 处理文件: qbitai_20260523_134325.json
+2026-05-23 13:59:47,218 - cleaner - INFO - 处理文件: techcrunch_ai_20260523_134339.json
+2026-05-23 13:59:47,218 - cleaner - INFO - 处理文件: hacker_news_20260523_134218.json
+2026-05-23 13:59:47,220 - cleaner - INFO - 清洗后的数据已保存到: data/processed/cleaned_20260523_135947.json
+2026-05-23 13:59:47,220 - cleaner - INFO - 清洗完成，共 28 条数据

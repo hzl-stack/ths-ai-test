@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from config import config
 from src.schema import NewsItem, SourceType, CrawlerResult
-from src.utils import setup_logging, save_json, format_datetime, get_raw_data_path
+from src.utils import setup_logging, save_json, format_datetime, get_source_data_path
 
 logger = setup_logging("crawler")
 
@@ -32,7 +32,7 @@ class BaseCrawler:
     def save_results(self, news_items: List[NewsItem]) -> bool:
         """保存抓取结果"""
         data = [item.dict() for item in news_items]
-        file_path = get_raw_data_path(self.source_name)
+        file_path = get_source_data_path(self.source_name)
         return save_json(data, file_path)
 
 class RSSCrawler(BaseCrawler):

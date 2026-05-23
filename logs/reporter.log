@@ -1,0 +1,4 @@
+2026-05-23 14:00:07,194 - reporter - INFO - 开始生成日报...
+2026-05-23 14:00:07,195 - reporter - INFO - 加载分析结果: output/analyzed_mock.json
+2026-05-23 14:00:07,200 - reporter - INFO - 日报已保存到: output/ai_news_report_20260523.html
+2026-05-23 14:00:07,200 - reporter - INFO - 日报生成完成

@@ -17,7 +17,7 @@ class DataCleaner:
     """数据清洗器"""
     
     def __init__(self):
-        self.raw_data_path = Path(config.paths.data_raw)
+        self.source_data_path = Path(config.paths.source_data)
         self.processed_data_path = Path(config.paths.data_processed)
         self.min_content_length = config.cleaner.min_content_length
         self.max_title_length = config.cleaner.max_title_length
@@ -28,7 +28,7 @@ class DataCleaner:
         logger.info("开始清洗所有数据")
         
         all_cleaned = []
-        raw_files = list(self.raw_data_path.glob("*.json"))
+        raw_files = list(self.source_data_path.glob("*.json"))
         
         for file_path in raw_files:
             logger.info(f"处理文件: {file_path.name}")

@@ -4,6 +4,8 @@ system:
   language: "zh-CN"
 
 paths:
+  source_data: "source-data"
+  logs: "logs"
   data_raw: "data/raw"
   data_processed: "data/processed"
   output: "output"
