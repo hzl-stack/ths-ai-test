@@ -444,3 +444,12 @@
 2026-05-23 14:58:17,679 - analyzer - INFO - 处理批次 3/10
 2026-05-23 15:00:10,248 - analyzer - INFO - 处理批次 4/10
 2026-05-23 15:02:38,118 - analyzer - WARNING - API调用失败 (尝试 1/3): HTTPSConnectionPool(host='open.bigmodel.cn', port=443): Read timed out. (read timeout=120)
+2026-05-23 15:04:16,696 - analyzer - INFO - 处理批次 5/10
+2026-05-23 15:05:45,464 - analyzer - INFO - 处理批次 6/10
+2026-05-23 15:07:18,055 - analyzer - INFO - 处理批次 7/10
+2026-05-23 15:08:46,169 - analyzer - INFO - 处理批次 8/10
+2026-05-23 15:10:13,184 - analyzer - INFO - 处理批次 9/10
+2026-05-23 15:11:49,785 - analyzer - INFO - 处理批次 10/10
+2026-05-23 15:13:20,052 - analyzer - INFO - 分析结果已保存到: output/analyzed_20260523_151320.json
+2026-05-23 15:13:20,052 - analyzer - INFO - 分析完成，成功 49 条，失败 0 条
+2026-05-23 15:16:39,046 - analyzer - ERROR - 解析响应失败: Unterminated string starting at: line 26 column 5 (char 500)

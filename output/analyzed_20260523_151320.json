@@ -1,0 +1,1458 @@
+{
+  "analyzed_at": "2026-05-23T15:13:20.050252",
+  "total_count": 49,
+  "success_count": 49,
+  "failed_count": 0,
+  "results": [
+    {
+      "original": {
+        "title": "Tokenisation via Convex Relaxations",
+        "content": "Tokenisation is an integral part of the current NLP pipeline. Current tokenisation algorithms such as BPE and Unigram are greedy algorithms -- they make locally optimal decisions without considering the resulting vocabulary as a whole. We instead formulate tokeniser construction as a linear program and solve it using convex optimisation tools, yielding a new algorithm we call ConvexTok. We find ConvexTok consistently improves intrinsic tokenisation metrics and the bits-per-byte (BpB) achieved by language models; it also improves downstream task performance, but less consistently. Furthermore, ConvexTok allows the user to certify how far their tokeniser is from optimal, with respect to a certain objective, via a lower bound, and we empirically find it to be within 1\\% of optimal at common vocabulary sizes.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22821v1",
+        "published_at": "2026-05-21T17:59:56",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "本文提出基于凸优化的新分词算法ConvexTok，替代BPE等贪婪算法。该算法改善了内在指标和语言模型的BpB，并允许用户评估分词器与最优解的距离，经验证其接近最优。",
+      "keywords": [
+        "分词",
+        "凸优化",
+        "ConvexTok",
+        "线性规划",
+        "BPE",
+        "语言模型",
+        "BpB"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "ConvexTok",
+        "BPE",
+        "Unigram"
+      ]
+    },
+    {
+      "original": {
+        "title": "Integrable Elasticity via Neural Demand Potentials",
+        "content": "We propose the Integrable Context-Dependent Demand Network (ICDN), a demand-first neural model for multiproduct retail demand. The model learns log-demand as a smooth, context-conditioned function of log-prices, allowing elasticities to be derived exactly from the learned demand surface. On the Dominick's beer dataset, ICDN improves out-of-sample generalization over a directed log-log benchmark and yields more stable, economically plausible elasticity estimates, especially for weakly identified cross-price effects.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22820v1",
+        "published_at": "2026-05-21T17:59:47",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "提出ICDN模型，一种多产品零售需求的神经网络模型。它将对数需求作为对数价格的平滑函数，精确推导弹性。在啤酒数据集上，泛化能力优于基准，弹性估计更稳定合理。",
+      "keywords": [
+        "ICDN",
+        "Integrable Elasticity",
+        "Neural Demand Model",
+        "Multiproduct Retail Demand",
+        "Cross-price Effects",
+        "Out-of-sample Generalization"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 3,
+      "related_companies": [
+        "Dominick's"
+      ],
+      "related_products": [
+        "ICDN"
+      ]
+    },
+    {
+      "original": {
+        "title": "Vector Policy Optimization: Training for Diversity Improves Test-Time Search",
+        "content": "Language models must now generalize out of the box to novel environments and work inside inference-scaling search procedures, such as AlphaEvolve, that select rollouts with a variety of task-specific reward functions. Unfortunately, the standard paradigm of LLM post-training optimizes a pre-specified scalar reward, often leading current LLMs to produce low-entropy response distributions and thus to struggle at displaying the diversity that inference-time search will require. We propose Vector Policy Optimization (VPO), an RL algorithm that explicitly trains policies to anticipate diverse downstream reward functions and to produce diverse solutions. VPO exploits that rewards are often vector-valued in practice, like per-test-case correctness in code generation or, say, multiple different user personas or reward models. VPO is essentially a drop-in replacement for the GRPO advantage estimator, but it trains the LLM to output a set of solutions where individual solutions specialize to different trade-offs in the vector reward space. Across four tasks, VPO matches or beats the strongest scalar RL baselines on test-time search (e.g. pass@k and best@k), with the gap widening as the search budget grows. For evolutionary search, VPO models unlock problems that GRPO models cannot solve at all. As test-time search becomes more standardized, optimizing for diversity may need to become the default post-training objective.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22817v1",
+        "published_at": "2026-05-21T17:59:26",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "针对LLM后训练优化标量奖励导致多样性不足的问题，提出向量策略优化(VPO)算法。VPO利用向量值奖励训练模型生成多样化解决方案，作为GRPO的替代方案。实验表明，VPO在测试时搜索中表现优于标量RL基线，并在进化搜索中解锁新能力，证明优化多样性或成后训练默认目标。",
+      "keywords": [
+        "VPO",
+        "向量策略优化",
+        "推理时搜索",
+        "多样性优化",
+        "强化学习",
+        "GRPO",
+        "AlphaEvolve",
+        "LLM后训练",
+        "向量奖励",
+        "进化搜索"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "AlphaEvolve"
+      ]
+    },
+    {
+      "original": {
+        "title": "Remember to be Curious: Episodic Context and Persistent Worlds for 3D Exploration",
+        "content": "Exploration is a prerequisite for learning useful behaviors in sparse-reward, long-horizon tasks, particularly within 3D environments. Curiosity-driven reinforcement learning addresses this via intrinsic rewards derived from the mismatch between the agent's predictive model of the world and reality. However, translating this intrinsic motivation to complex, photorealistic environments remains difficult, as agents can become trapped in local loops and receive fresh rewards for revisiting forgotten states. In this work, we demonstrate that this failure stems from a lack of spatial persistence and episodic context. We show that effective curiosity requires a model of the world that is persistent and continuously updated, paired with an agent that maintains an episodic trajectory history to navigate toward novel regions. We achieve this using an online 3D reconstruction as a persistent model of the world, while the agent policy is parameterized as a sequence model over RGB observations to maintain episodic context. This design enables effective exploration during training while allowing the agent to navigate using solely RGB frames at deployment. Trained purely via curiosity on HM3D, our agent outperforms RL-based active mapping baselines and generalizes zero-shot to Gibson and AI-generated worlds. Our end-to-end policy enables efficient adaptation to downstream tasks, such as apple picking and image-goal navigation, outperforming from-scratch baselines. Please see video results at https://recuriosity.github.io/.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22814v1",
+        "published_at": "2026-05-21T17:58:06",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "针对好奇心驱动强化学习在3D环境中易陷入局部循环的问题，本文提出结合在线3D重建（持久世界模型）与序列模型（维持情景上下文）的新方法。该方法在HM3D上表现优异，零样本泛化至Gibson等环境，并高效适应下游任务。",
+      "keywords": [
+        "Curiosity-driven reinforcement learning",
+        "3D exploration",
+        "Episodic context",
+        "Persistent world model",
+        "Online 3D reconstruction",
+        "Sequence model",
+        "Zero-shot generalization",
+        "HM3D",
+        "Sparse-reward"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "HM3D",
+        "Gibson"
+      ]
+    },
+    {
+      "original": {
+        "title": "The Matching Principle: A Geometric Theory of Loss Functions for Nuisance-Robust Representation Learning",
+        "content": "Robustness, domain adaptation, photometric and occlusion invariance, compositional generalisation, temporal robustness, alignment safety, and classical anisotropic regularisation are usually treated as separate problems with separate method families. This paper argues that much of their shared structure is one statistical problem: estimate the covariance of label-preserving deployment nuisance, then regularise the encoder Jacobian along a matrix whose range covers that covariance (the matching principle). CORAL, adversarial training, IRM, augmentation, metric learning, Jacobian penalties, and alignment-style constraints are different estimators of that object, not independent robustness tricks. In the linear-Gaussian model we prove closed-form optimality (Theorem A), including cube-root water-filling within the matched range; necessity of range coverage for quadratic Jacobian penalties (Theorem G); the same range dichotomy at deep global minima; and two falsification controls (Lemma C; Corollaries E), with seven conditional consistency lemmas (D1-D7) for estimation under standard identifiability assumptions. We introduce the Trajectory Deviation Index (TDI), a label-free probe of embedding sensitivity when task accuracy or Jacobian Frobenius norm is insufficient. Thirteen pre-registered blocks from classical ML through Qwen2.5-7B test the predicted matched, then isotropic, then wrong-W ordering on geometry and deployment drift; twelve pass, and the sole exception (Office-31) is an eigengap failure named before the run. At 7B scale, matched style-PMH improves selective honesty and preserves Style TDI where standard DPO degrades it. The contribution is naming the deployment nuisance covariance, stating what the regulariser must do, and supplying a closed-form falsifiable theory once that object is identified, not universality on every leaderboard.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22800v1",
+        "published_at": "2026-05-21T17:53:28",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "该论文提出“匹配原则”，将多种鲁棒性问题统一为估计部署干扰协方差并对编码器雅可比矩阵正则化的统计问题。研究证明了闭式最优性，引入轨迹偏差指数(TDI)，并在包括Qwen2.5-7B在内的模型上验证了理论，证明匹配style-PMH优于标准DPO。",
+      "keywords": [
+        "匹配原则",
+        "鲁棒性",
+        "损失函数",
+        "雅可比矩阵正则化",
+        "部署干扰协方差",
+        "轨迹偏差指数",
+        "Qwen2.5-7B"
+      ],
+      "category": "技术突破",
+      "sentiment": "neutral",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "Qwen2.5-7B"
+      ]
+    },
+    {
+      "original": {
+        "title": "Finite-Particle Convergence Rates for Conservative and Non-Conservative Drifting Models",
+        "content": "We propose and analyze a conservative drifting method for one-step generative modeling. The method replaces the original displacement-based drifting velocity by a kernel density estimator (KDE)-gradient velocity, namely the difference of the kernel-smoothed data score and the kernel-smoothed model score. This velocity is a gradient field, addressing the non-conservatism issue identified for general displacement-based drifting fields. We prove continuous-time finite-particle convergence bounds for the conservative method on $\\R^d$: a joint-entropy identity yields bounds for the empirical Stein drift, the smoothed Fisher discrepancy of the KDE, and the squared center velocity. The main finite-particle correction is a reciprocal-KDE self-interaction term, and we give deterministic and high-probability local-occupancy conditions under which this term is controlled. We keep the quadrature constants explicit and track their possible bandwidth dependence: the root residual-velocity rate $N^{-1/(d+4)}$ holds under an additional $h$-uniform quadrature regularity condition, while a more general growth condition yields the optimized root rate $N^{-(2-β)/(2(d+4-β))}$, where $0\\le β<2$. We also analyze the non-conservative drifting method with Laplace kernel, corresponding to the original displacement-based velocity proposed in~\\cite{deng2026drifting}. For this method, a sharp companion kernel decomposes the velocity into a positive scalar preconditioning of a sharp-score mismatch plus a Laplace scale-mismatch residual, producing an analogous finite-particle rate with an unavoidable residual term. Finally, we explain how the continuous-time residual-velocity bounds translate into one-step generation guarantees through the explicit drift size $η$.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22795v1",
+        "published_at": "2026-05-21T17:49:09",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "本文提出一种用于单步生成模型的保守漂移方法，通过KDE梯度速度解决非保守问题，并证明了其连续时间有限粒子收敛界限。同时分析了非保守漂移方法，并解释了残差速度界限如何转化为单步生成保证。",
+      "keywords": [
+        "生成模型",
+        "保守漂移",
+        "核密度估计",
+        "收敛率",
+        "有限粒子",
+        "Stein漂移",
+        "Fisher差异",
+        "拉普拉斯核",
+        "单步生成"
+      ],
+      "category": "技术突破",
+      "sentiment": "neutral",
+      "importance": 3,
+      "related_companies": [],
+      "related_products": []
+    },
+    {
+      "original": {
+        "title": "MOSS: Self-Evolution through Source-Level Rewriting in Autonomous Agent Systems",
+        "content": "Autonomous agentic systems are largely static after deployment: they do not learn from user interactions, and recurring failures persist until the next human-driven update ships a fix. Self-evolving agents have emerged in response, but all confine evolution to text-mutable artifacts -- skill files, prompt configurations, memory schemas, workflow graphs -- and leave the agent harness untouched. Since routing, hook ordering, state invariants, and dispatch live in code rather than in any text artifact, an entire class of structural failure is physically unreachable from the text layer. We argue that source-level adaptation is a fundamentally more general medium: it is Turing-complete, a strict superset of every text-mutable scope, takes effect deterministically rather than through base-model compliance, and does not erode under long-context drift. We present MOSS, a system that performs self-rewriting at the source level on production agentic substrates. Each evolution is anchored to an automatically curated batch of production-failure evidence and proceeds through a deterministic multi-stage pipeline; code modification is delegated to a pluggable external coding-agent CLI while MOSS retains stage ordering and verdicts. Candidates are verified by replaying the batch against the candidate image in ephemeral trial workers, then promoted via user-consent-gated, in-place container swap with health-probe-gated rollback. On OpenClaw, MOSS lifts a four-task mean grader score from 0.25 to 0.61 in a single cycle without human intervention.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22794v1",
+        "published_at": "2026-05-21T17:48:33",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "MOSS系统实现了自主智能体的源码级自我重写，突破了传统仅修改文本工件的局限，能解决深层结构性故障。通过确定性流水线与外部编码代理修改代码，并经回滚验证，在OpenClaw上将评分从0.25提升至0.61。",
+      "keywords": [
+        "自主智能体",
+        "源码级重写",
+        "自我进化",
+        "结构性故障",
+        "确定性流水线",
+        "MOSS",
+        "OpenClaw",
+        "容器交换"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "MOSS",
+        "OpenClaw"
+      ]
+    },
+    {
+      "original": {
+        "title": "Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention",
+        "content": "Linear attention replaces the unbounded cache of softmax attention with a fixed-size recurrent state, reducing sequence mixing to linear time and decoding to constant memory. The hard part is not just what to forget, but how to edit this compressed memory without scrambling existing associations. Delta-rule models subtract the current read before writing a new value, and Kimi Delta Attention (KDA) sharpens forgetting with channel-wise decay. But the active edit still uses a single scalar gate to control two different things: how much old content to erase on the key side and how much new content to commit on the value side. We introduce Gated DeltaNet-2, which generalizes both Gated DeltaNet and KDA by inheriting adaptive forgetting and channel-wise decay while addressing their shared limitation, the scalar tie between erasing and writing. Gated Delta Rule-2 separates these roles with a channel-wise erase gate b_t and a channel-wise write gate w_t, reducing to KDA when both gates collapse to the same scalar and to Gated DeltaNet when the decay also collapses. We derive a fast-weight update view, a chunkwise WY algorithm with channel-wise decay absorbed into asymmetric erase factors, and a gate-aware backward pass that preserves efficient parallel training. At 1.3B parameters trained on 100B FineWeb-Edu tokens, Gated DeltaNet-2 achieves the strongest overall results among Mamba-2, Gated DeltaNet, KDA, and Mamba-3 variants across language modeling, commonsense reasoning, and retrieval. Its advantage is most pronounced on long-context RULER needle-in-a-haystack benchmarks, where it improves the evaluated multi-key retrieval setting and remains strong in both recurrent and hybrid settings. Code is available at https://github.com/NVlabs/GatedDeltaNet-2.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22791v1",
+        "published_at": "2026-05-21T17:44:57",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "Gated DeltaNet-2解耦了线性注意力中的擦除与写入操作，引入通道级擦除门和写入门，解决了现有模型标量门耦合的局限。1.3B参数模型实验表明，其在语言建模、常识推理及长上下文检索任务中表现最优。",
+      "keywords": [
+        "Linear Attention",
+        "Gated DeltaNet-2",
+        "Erase and Write Decoupling",
+        "Channel-wise Gates",
+        "Long-context Retrieval",
+        "NVlabs",
+        "Delta Rule",
+        "Recurrent State"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "NVlabs"
+      ],
+      "related_products": [
+        "Gated DeltaNet-2",
+        "Gated DeltaNet",
+        "Kimi Delta Attention",
+        "Mamba-2",
+        "Mamba-3",
+        "FineWeb-Edu",
+        "RULER"
+      ]
+    },
+    {
+      "original": {
+        "title": "LCGuard: Latent Communication Guard for Safe KV Sharing in Multi-Agent Systems",
+        "content": "Large language model (LLM)-based multi-agent systems increasingly rely on intermediate communication to coordinate complex tasks. While most existing systems communicate through natural language, recent work shows that latent communication, particularly through transformer key-value (KV) caches, can improve efficiency and preserve richer task-relevant information. However, KV caches also encode contextual inputs, intermediate reasoning states, and agent-specific information, creating an opaque channel through which sensitive content may propagate across agents without explicit textual disclosure. To address this, we introduce \\textbf{LCGuard} (Latent Communication Guard), a framework for safe KV-based latent communication in multi-agent LLM systems. LCGuard treats shared KV caches as latent working memory and learns representation-level transformations before cache artifacts are transmitted across agents. We formalize representation-level sensitive information leakage operationally through reconstruction: a shared cache artifact is unsafe if an adversarial decoder can recover agent-specific sensitive inputs from it. This leads to an adversarial training formulation in which the adversary learns to reconstruct sensitive inputs, while LCGuard learns transformations that preserve task-relevant semantics and reduce reconstructable information. Empirical evaluations across multiple model families and multi-agent benchmarks show that LCGuard consistently reduces reconstruction-based leakage and attack success rates while maintaining competitive task performance compared to standard KV-sharing baselines.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22786v1",
+        "published_at": "2026-05-21T17:42:12",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "LCGuard是针对多智能体LLM系统中KV缓存潜在通信的安全框架。它通过学习表示级转换，防止敏感信息通过共享KV缓存泄露，采用对抗训练在保留任务语义的同时降低信息可重建性，有效减少泄漏和攻击成功率。",
+      "keywords": [
+        "LLM",
+        "Multi-Agent Systems",
+        "KV Cache",
+        "Latent Communication",
+        "Information Leakage",
+        "Adversarial Training",
+        "LCGuard",
+        "Privacy Protection"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "LCGuard"
+      ]
+    },
+    {
+      "original": {
+        "title": "Evaluating Commercial AI Chatbots as News Intermediaries",
+        "content": "AI chatbots are rapidly shaping how people encounter the news, yet no prior study has systematically measured how accurately these systems, with their proprietary search integrations and retrieval-synthesis pipelines, handle emerging facts across languages and regions. We present a 14-day (February 9-22, 2026) evaluation of six AI chatbots (Gemini 3 Flash and Pro, Grok 4, Claude 4.5 Sonnet, GPT-5 and GPT-4o mini) on 2,100 factual questions derived from same-day BBC News reporting across six regional services (US & Canada, Arabic, Afrique, Hindi, Russian, Turkish). The best systems achieve over 90% multiple-choice accuracy on questions about events reported hours earlier. The same systems, however, lose 11-13% under free-response evaluation, and 16-17% across the cohort. We further characterize three failure patterns. First, every model achieves its lowest accuracy on Hindi (79% vs. 89-91% elsewhere) and citations indicate an Anglophone retrieval bias (e.g., models answering Hindi queries cite English Wikipedia more than any Hindi outlet). Second, retrieval, not reasoning, failures drive over 70% of all errors. When models retrieve a correct source, they often extract the correct answer; the problem is to land on the right source in the first place. Third, models achieving 88-96% accuracy on well-formed questions drop to 19-70% when questions contain subtle false premises, with the most vulnerable model accepting fabricated facts 64% of the time. We also identify a detection-accuracy paradox: the best false-premise detector ranks second in adversarial accuracy (abstention rate), while a weaker detector ranks first, showing that premise detection and answer recovery are partially independent capabilities. Overall, these suggest that high accuracy can mask systematic regional inequity, near-total dependence on retrieval infrastructure, and vulnerability to imperfect queries real users pose.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22785v1",
+        "published_at": "2026-05-21T17:42:07",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "研究评估6款主流AI聊天机器人处理多语种新闻事实的准确性。最高多选准确率超90%，但自由回答下降，且存在三大缺陷：印地语准确率低及英语检索偏见、超70%错误源于检索失败、对含错误前提问题极度脆弱。高准确率掩盖了地区不平等及检索依赖。",
+      "keywords": [
+        "AI聊天机器人",
+        "新闻中介",
+        "准确性评估",
+        "检索偏见",
+        "错误前提",
+        "多语种",
+        "检索失败"
+      ],
+      "category": "其他",
+      "sentiment": "negative",
+      "importance": 4,
+      "related_companies": [
+        "Google",
+        "xAI",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "related_products": [
+        "Gemini 3 Flash",
+        "Gemini 3 Pro",
+        "Grok 4",
+        "Claude 4.5 Sonnet",
+        "GPT-5",
+        "GPT-4o mini"
+      ]
+    },
+    {
+      "original": {
+        "title": "DeltaBox: Scaling Stateful AI Agents with Millisecond-Level Sandbox Checkpoint/Rollback",
+        "content": "LLM-powered AI agents require high-frequency state exploration (e.g., test-time tree search and reinforcement learning), relying on rapid checkpoint and rollback (C/R) of the complete sandbox state, including files and process state (e.g., memory, contexts, etc.). Existing mechanisms duplicate the entire state, causing hundreds of milliseconds to seconds of latency per C/R, which severely bottlenecks deep search and large-scale fan-outs. This paper observes that subsequent checkpoints in AI agents are highly similar. Therefore, instead of full duplication, a sandbox should only duplicate the changes between consecutive checkpoints (Key Insight). However, it is non-trivial to realize the idea, mainly due to the missing OS supports. This paper proposes a new OS-level abstraction, DeltaState, to enable the change-based transactional C/R for AI agents with two co-designed OS mechanisms. First, DeltaFS enables change-based filesystem C/R by organizing the file states into layers and dynamically freezing the writable layer and inserting a new one during checkpoint, reducing file updates to copy-on-write, and making rollback a simple layer switch. Second, DeltaCR enables change-based process state C/R using incremental dumps, and accelerates rollback by bypassing traditional pipelines to directly fork() from a frozen template process. We then present DeltaBox, a novel agent sandbox achieving millisecond level C/R through the two new mechanisms. Evaluations on SWE-bench and RL micro-benchmarks show DeltaBox completes checkpoint and rollback in millisecond-level latency (14ms and 5ms, respectively), empowering agents to explore substantially more nodes under fixed time budgets.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22781v1",
+        "published_at": "2026-05-21T17:36:17",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "本文提出DeltaBox，一种新型AI代理沙箱。针对现有检查点/回滚(C/R)机制延迟高的问题，引入OS级抽象DeltaState，通过DeltaFS和DeltaCR机制实现基于增量的C/R，将延迟降至毫秒级（14ms/5ms），显著提升代理状态探索效率。",
+      "keywords": [
+        "AI Agents",
+        "Sandbox",
+        "Checkpoint/Rollback",
+        "DeltaBox",
+        "DeltaState",
+        "OS-level abstraction",
+        "LLM",
+        "Reinforcement Learning",
+        "SWE-bench",
+        "Incremental dumps"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "DeltaBox",
+        "DeltaState",
+        "DeltaFS",
+        "DeltaCR"
+      ]
+    },
+    {
+      "original": {
+        "title": "FAME: Failure-Aware Mixture-of-Experts for Message-Level Log Anomaly Detection",
+        "content": "Production systems generate millions of log lines daily, yet most anomaly detectors operate at the session or window-level, flagging groups of lines rather than identifying the specific message responsible. This coarse granularity forces operators to inspect many routine lines per alert. Message-level detection offers finer granularity, but remains challenging. A single event template may correspond to both normal and anomalous messages, failures arise from heterogeneous subsystems, and line-level labeling at scale is impractical. Although large language models (LLMs) can reason over log semantics, applying them to every line is too costly for continuous monitoring. We present FAME (Failure-Aware Mixture-of-Experts), a label-efficient message-level mixture-of-experts framework that uses an LLM only once offline. We annotate at most K labeled lines per template to derive binary normal/anomaly indicators and representative examples. The LLM proposes a partition of templates into failure domains, and a certification step validates the proposal before training. FAME trains a lightweight router and domain experts that run on-premise and output anomaly predictions and failure-domain labels. On BGL, FAME achieves F1 = 98.16 at K = 100 reducing annotation effort by 76x and detects 86.3% of anomalies from unseen EventIDs. On Thunderbird, FAME reaches F1 = 99.95 with perfect recall.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22779v1",
+        "published_at": "2026-05-21T17:34:53",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "FAME是一种标签高效的消息级日志异常检测混合专家框架。它仅离线使用一次LLM划分故障域，训练轻量级路由器和领域专家进行在线预测。在BGL和Thunderbird数据集上F1分别达98.16和99.95，大幅降低标注成本。",
+      "keywords": [
+        "FAME",
+        "日志异常检测",
+        "混合专家模型",
+        "大语言模型",
+        "消息级检测",
+        "标签高效",
+        "故障域"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "FAME"
+      ]
+    },
+    {
+      "original": {
+        "title": "SDPM: Survival Diffusion Probabilistic Model for Continuous-Time Survival Analysis",
+        "content": "Survival analysis aims to estimate a time-to-event distribution from data with censored observations. Many existing methods either impose structural assumptions on the hazard function or discretize the time axis, which may limit flexibility and introduce approximation errors. We propose the Survival Diffusion Probabilistic Model (SDPM), a generative approach to continuous-time survival analysis. SDPM models the conditional distribution of the survival outcome, represented by the pair of observed time and censoring indicator, $\\mathbb{P}(T,δ\\mid \\mathbf{x})$, using a denoising diffusion model. Under the assumption of conditionally independent censoring, conditional samples generated by the model can be transformed into survival function estimates using the Kaplan-Meier estimator. This formulation avoids parametric assumptions on the event-time distribution and does not require a discretization of the output time space. The model operates in a transformed target space, using standardized log-times and a continuous Gaussian-mixture representation of the censoring indicator. We evaluate SDPM on ten real survival datasets and compare it with five strong baselines, including tree-based, boosting-based, and neural survival models. Results show that SDPM achieves competitive predictive performance across C-index, integrated time-dependent AUC, and integrated Brier score. A study on synthetic Cox-Weibull data demonstrates that SDPM can recover the shape of an underlying continuous survival distribution more accurately than a strong nonparametric baseline when sufficiently many samples are generated. An ablation study confirms the importance of the proposed target-space transformations, which improve event-rate calibration, reduce invalid generated times, and provide consistent gains in predictive discrimination. Codes implementing the proposed model are publicly available.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22776v1",
+        "published_at": "2026-05-21T17:33:47",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "提出SDPM，一种基于去噪扩散模型的连续时间生存分析生成方法。它避免了传统方法的参数假设和时间离散化，通过Kaplan-Meier估计转换生成样本。在10个真实数据集上表现优异，消融实验验证了目标空间转换的有效性，代码已开源。",
+      "keywords": [
+        "SDPM",
+        "生存分析",
+        "扩散模型",
+        "连续时间",
+        "去噪扩散",
+        "Kaplan-Meier估计",
+        "生成模型"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "SDPM"
+      ]
+    },
+    {
+      "original": {
+        "title": "MambaGaze: Bidirectional Mamba with Explicit Missing Data Modeling for Cognitive Load Assessment from Eye-Gaze Tracking Data",
+        "content": "Real-time cognitive load assessment from eye-tracking signals could potentially enable adaptive human-centered-AI such as safety-critical applications such as driver vigilance monitoring or automated flight deck assistance, yet two challenges persist: handling frequent data missingness from blinks and tracking failures, and efficiently modeling long-range temporal dependencies. We propose MambaGaze, a framework that addresses these challenges through 1) XMD encoding, which augments raw features with observation masks and time-deltas to explicitly model data uncertainty, and 2) bidirectional Mamba-2, which captures temporal dependencies with linear computational complexity. Experiments on CLARE and CL-Drive datasets under leave-one-subject-out evaluation show that MambaGaze achieves 76.8% and 73.1% accuracy, respectively, outperforming CNN, Transformer, ResNet, and VGG baselines by 4-12 percentage points. Edge deployment benchmarks on NVIDIA Jetson platforms demonstrate real-time inference at 43-68 FPS with power consumption below 7.5W, confirming feasibility for wearable cognitive load monitoring.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22775v1",
+        "published_at": "2026-05-21T17:33:41",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "MambaGaze提出用于眼动追踪实时认知负荷评估的框架，通过XMD编码处理数据缺失，利用双向Mamba-2建模时序依赖。在两个数据集上准确率显著优于基线，并在NVIDIA Jetson上实现低功耗实时推理，适用于可穿戴监控。",
+      "keywords": [
+        "MambaGaze",
+        "认知负荷评估",
+        "眼动追踪",
+        "双向Mamba-2",
+        "数据缺失建模",
+        "XMD编码",
+        "边缘部署",
+        "实时推理"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "NVIDIA"
+      ],
+      "related_products": [
+        "MambaGaze",
+        "NVIDIA Jetson"
+      ]
+    },
+    {
+      "original": {
+        "title": "CogAdapt: Transferring Clinical ECG Foundation Models to Wearable Cognitive Load Assessment via Lead Adaptation",
+        "content": "Real-time cognitive load assessment is essential for adaptive human-computer interaction but remains challenging due to limited labeled data and poor cross-subject generalization. Recent ECG foundation models pre-trained on millions of clinical recordings offer rich representations, but cannot be directly applied to wearable devices due to sensor configuration mismatch and task differences. In this paper, we propose CogAdapt, a framework that adapts clinical ECG foundation models to wearable cognitive load assessment. CogAdapt introduces LeadBridge, a learnable adapter that transforms 3-lead wearable signals into anatomically consistent 12-lead representations, and ProFine, a progressive fine-tuning strategy that gradually unfreezes encoder layers while preventing catastrophic forgetting. Evaluations on two public datasets (CLARE and CL-Drive) under leave-one-subject-out cross-validation show that CogAdapt substantially outperforms baselines trained from scratch, achieving macro-F1 scores of 0.626 and 0.768. These results demonstrate the promise of foundation model adaptation for subject-independent cognitive load assessment from wearable sensors.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22774v1",
+        "published_at": "2026-05-21T17:33:35",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "提出CogAdapt框架，通过LeadBridge适配器和ProFine渐进微调策略，将临床ECG基础模型迁移至可穿戴设备认知负荷评估，解决传感器不匹配与任务差异问题，在公开数据集上显著优于基线。",
+      "keywords": [
+        "CogAdapt",
+        "ECG基础模型",
+        "认知负荷评估",
+        "可穿戴设备",
+        "LeadBridge",
+        "ProFine",
+        "迁移学习",
+        "渐进微调"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "CogAdapt",
+        "LeadBridge",
+        "ProFine"
+      ]
+    },
+    {
+      "original": {
+        "title": "Deep Reinforcement Learning for Flexible Job Shop Scheduling with Random Job Arrivals",
+        "content": "The Flexible Job Shop Scheduling Problem (FJSP) is the optimal allocation of a set of jobs to machines. Two primary challenges persist in FJSP: the unpredictable arrival of future jobs and the combinatorial complexity of the problem, rendering it intractable for conventional mixed-integer linear programming solvers. This paper proposes an event-based \\gls{DRL} approach to solve FJSP with random job arrivals. Specifically, we employ the Proximal Policy Optimization algorithm and use lightweight Multi-Layer Perceptrons to train the \\gls{DRL} agent for minimizing the total completion time of all jobs. We design the state representation to be directly accessible from the environment, and limit the learning agent to selecting from among a set of well-established dispatching rules. Simulations show that our \\gls{DRL} approach outperforms any of the individual dispatching rules on datasets with varying heterogeneity and job arrival rates. We benchmark our \\gls{DRL} against an arrival-triggered mixed-integer linear programming solution and show that our method achieves good performance especially when the datasets are heterogeneous.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22773v1",
+        "published_at": "2026-05-21T17:33:09",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "本文提出一种基于事件的深度强化学习方法（采用PPO算法和轻量级MLP），解决带有随机工件到达的柔性作业车间调度问题（FJSP）。该方法将动作限制在成熟调度规则内以最小化总完工时间。仿真表明，其优于单一调度规则，且在异构数据集上优于触发式MILP方案。",
+      "keywords": [
+        "Deep Reinforcement Learning",
+        "Flexible Job Shop Scheduling",
+        "FJSP",
+        "Proximal Policy Optimization",
+        "PPO",
+        "Random Job Arrivals",
+        "Dispatching Rules",
+        "Mixed-Integer Linear Programming"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 3,
+      "related_companies": [],
+      "related_products": []
+    },
+    {
+      "original": {
+        "title": "Reducing Political Manipulation with Consistency Training",
+        "content": "Large language models (LLMs) exhibit systematic political bias across a variety of sensitive contexts. We find that LLMs handle counterpart topics from opposing political sides asymmetrically. We refer to this phenomenon as covert political bias and identify 7 categories of techniques through which it operates. We propose two metrics for covert bias: Sentiment Consistency measures symmetry in rhetoric and framing across paired political prompts; Helpfulness Consistency measures symmetric depth and engagement. To reduce both types of covert bias, we introduce Political Consistency Training (PCT), an RL training method with two complementary paradigms: Sentiment Consistency Training and Helpfulness Consistency Training. We show that PCT preserves overall helpfulness, substantially reduces covert political bias, and generalizes to held-out benchmarks. We release our work at https://political-manipulation.ai",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22771v1",
+        "published_at": "2026-05-21T17:32:40",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "研究发现大语言模型存在隐蔽政治偏见，并提出情感一致性和有用性一致性两个评估指标。为减少该偏见，引入强化学习方法政治一致性训练（PCT），该方法能在保持模型整体有用性的同时大幅降低隐蔽政治偏见，且具泛化能力。",
+      "keywords": [
+        "LLM",
+        "政治偏见",
+        "隐蔽政治偏见",
+        "一致性训练",
+        "PCT",
+        "强化学习",
+        "情感一致性",
+        "有用性一致性"
+      ],
+      "category": "技术突破",
+      "sentiment": "neutral",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "Political Consistency Training (PCT)"
+      ]
+    },
+    {
+      "original": {
+        "title": "Understanding Data Temporality Impact on Large Language Models Pre-training",
+        "content": "Large language models (LLMs) are typically trained on shuffled corpora, yielding models whose knowledge is frozen at train time and whose temporal grounding remains poorly understood. In this work, we study the impact of pre-training dynamics on the acquisition of time-sensitive factual knowledge, focusing specifically on data ordering. Our main contributions are twofold. First, we introduce a comprehensive benchmark of over 7,000 temporally grounded questions and an evaluation protocol that enables analysis of whether models correctly associate facts with their corresponding time periods. Second, we pretrain 6B-parameter models on temporally ordered Common Crawl snapshots and compare them against standard shuffled pre-training. Our results show that sequentially trained models match shuffled baselines on general language understanding and common knowledge while consistently exhibiting more up-to-date and temporally precise knowledge. Temporally ordered pre-training yields improved factual freshness, while shuffled pre-training peaks on older data, possibly due to increased factual repetition. These findings, along with the release of our code at https://github.com/kyutai-labs/kairos , checkpoints, and datasets at https://huggingface.co/collections/kyutai/kairos provide a foundation for future research on continual learning for LLMs.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22769v1",
+        "published_at": "2026-05-21T17:31:17",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "该研究探讨数据时序性对LLM预训练的影响。通过引入7000+时序基准测试并预训练6B参数模型，发现按时间顺序训练的模型在保持通用语言理解的同时，具备更时效和精确的知识，而打乱训练则偏向旧数据。研究发布了代码和数据集。",
+      "keywords": [
+        "Large Language Models",
+        "Pre-training",
+        "Data Temporality",
+        "Data Ordering",
+        "Factual Freshness",
+        "Continual Learning",
+        "Benchmark",
+        "Common Crawl",
+        "Kairos"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "Kyutai"
+      ],
+      "related_products": [
+        "Kairos"
+      ]
+    },
+    {
+      "original": {
+        "title": "Uniform Diffusion Models Revisited: Leave-One-Out Denoiser and Absorbing State Reformulation",
+        "content": "Discrete diffusion models are often trained through clean-data prediction, but the prediction can be used in different ways to define the reverse dynamics. In Masked Diffusion Models (MDM) these choices largely coincide, whereas in Uniform Diffusion Models (UDM) they do not. We show that the standard plug-in bridge parameterization for UDM is not optimized by the denoising posterior, but by a leave-one-out posterior that predicts each clean token without using its own noisy observation. This identifies a mismatch between the plug-in ELBO and the usual cross-entropy denoising objective. We characterize the leave-one-out target and derive exact conversions between the denoiser, the leave-one-out posterior, and the score. These conversions allow us to disentangle parameterization and training objective. Our results also lead to inference improvements without any additional training through an informed predictor-corrector sampler and improved temperature sampling based on the leave-one-out predictor. We further introduce an absorbing-state reformulation of uniform diffusion that preserves the UDM joint law while decomposing it into masked-diffusion-like sampling operations, with simpler denoising posteriors, carry-over unmasking, and a natural remasking mechanism. On language modeling, leave-one-out parameterizations consistently improve UDM generation, while the absorbing construction matches or surpasses masked diffusion. These results suggest that the empirical gap between masked and uniform diffusion is driven less by the choice of marginals themselves than by parameterization and sampling design. The code and models can be found at https://github.com/samsongourevitch/rev_udm.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22765v1",
+        "published_at": "2026-05-21T17:27:19",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "本文重新审视均匀扩散模型(UDM)，指出标准参数化存在不匹配，提出留一法后验和吸收态重构。该方法解耦参数化与训练目标，改进推理采样，在语言建模上超越掩码扩散，揭示参数化与采样设计比边缘分布更关键。",
+      "keywords": [
+        "Discrete Diffusion Models",
+        "Uniform Diffusion Models",
+        "Leave-One-Out Posterior",
+        "Absorbing State Reformulation",
+        "Masked Diffusion Models",
+        "Denoising",
+        "Parameterization",
+        "Language Modeling"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "rev_udm"
+      ]
+    },
+    {
+      "original": {
+        "title": "Advancing Mathematics Research with AI-Driven Formal Proof Search",
+        "content": "Large language models (LLMs) increasingly excel at mathematical reasoning, but their unreliability limits their utility in mathematics research. A mitigation is using LLMs to generate formal proofs in languages like Lean. We perform the first large-scale evaluation of this method's ability to solve open problems. Our most capable agent autonomously resolved 9 of 353 open Erdős problems at the per-problem cost of a few hundred dollars, proved 44/492 OEIS conjectures, and is being deployed in combinatorics, optimization, graph theory, algebraic geometry, and quantum optics research. A basic agent alternating LLM-based generation with Lean-based verification replicated the Erdős successes but proved costlier on the hardest problems. These findings demonstrate the power of AI-aided formal proof search and shed light on the agent designs that enable it.",
+        "source": "arxiv_cs_ai",
+        "source_type": "official",
+        "url": "https://arxiv.org/abs/2605.22763v1",
+        "published_at": "2026-05-21T17:24:57",
+        "extracted_at": "2026-05-23T14:16:04"
+      },
+      "summary": "研究首次大规模评估LLM生成形式化证明解决数学开放问题的能力。最强AI智能体自主解决了9个Erdős开放问题并证明44个OEIS猜想，已部署于多个数学及量子光学研究领域，证实了AI辅助形式证明搜索的巨大潜力。",
+      "keywords": [
+        "LLM",
+        "Formal Proof Search",
+        "Lean",
+        "Erdős problems",
+        "OEIS conjectures",
+        "Mathematical Reasoning",
+        "AI Agent"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": [
+        "Lean"
+      ]
+    },
+    {
+      "original": {
+        "title": "AI is being used to resurrect the voices of dead pilots",
+        "content": "People used AI on a spectrogram image of cockpit recordings to reconstruct them, forcing the NTSB to temporarily block access to its docket system.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/22/ai-is-being-used-to-resurrect-the-voices-of-dead-pilots/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "人们利用AI从驾驶舱录音频谱图中重建已故飞行员的声音，此举引发数据安全与伦理担忧，迫使美国国家运输安全委员会（NTSB）暂时封锁其案卷系统的访问权限。",
+      "keywords": [
+        "AI",
+        "voice reconstruction",
+        "dead pilots",
+        "cockpit recordings",
+        "spectrogram",
+        "NTSB",
+        "docket system",
+        "AI ethics"
+      ],
+      "category": "政策监管",
+      "sentiment": "negative",
+      "importance": 4,
+      "related_companies": [
+        "NTSB"
+      ],
+      "related_products": [
+        "NTSB docket system"
+      ]
+    },
+    {
+      "original": {
+        "title": "Google goes for the glitter with disco-ball icons: ‘Are y’all sure you still want this?’",
+        "content": "You can now disco ball-ify your entire Pixel home screen, says Google.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/22/google-goes-for-the-glitter-with-disco-ball-icons-are-yall-sure-you-still-want-this/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "谷歌为Pixel手机推出迪斯科球风格图标功能，允许用户将整个主屏幕迪斯科球化，谷歌甚至调侃用户是否真的想要此功能。",
+      "keywords": [
+        "Google",
+        "Pixel",
+        "迪斯科球",
+        "图标",
+        "主屏幕",
+        "个性化"
+      ],
+      "category": "产品发布",
+      "sentiment": "neutral",
+      "importance": 2,
+      "related_companies": [
+        "Google"
+      ],
+      "related_products": [
+        "Pixel"
+      ]
+    },
+    {
+      "original": {
+        "title": "How VCs and founders use inflated ‘ARR’ to crown AI startups",
+        "content": "Some AI startups are stretching traditional revenue metrics when talking about progress publicly. And their investors are fully aware.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/22/how-vcs-and-founders-use-inflated-arr-to-kingmake-ai-startups/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "AI初创公司和风投机构正在公开夸大ARR（年度经常性收入）等传统收入指标来包装公司进展，而投资者对此心知肚明。",
+      "keywords": [
+        "AI startups",
+        "VCs",
+        "ARR",
+        "inflated",
+        "revenue metrics",
+        "founders",
+        "investors"
+      ],
+      "category": "资本市场",
+      "sentiment": "negative",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": []
+    },
+    {
+      "original": {
+        "title": "Elon Musk can’t hear you over the sound of his $1.75 trillion IPO",
+        "content": "The SpaceX S-1 is finally here, and the story it tells goes&#160;way further&#160;than rockets. The filing runs to 36 pages of risk factors alone, and the numbers inside match the ambition: a&#160;$28 trillion&#160;total addressable market, a pay package tied to&#160;establishing&#160;a Mars colony, and a valuation target that would make it the largest IPO in American [&#8230;]",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/podcast/elon-musk-cant-hear-you-over-the-sound-of-his-1-75-trillion-ipo/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "SpaceX提交S-1文件，计划进行1.75万亿美元IPO，目标成为美国最大IPO。文件显示其总可达市场规模达28万亿美元，且马斯克薪酬与建立火星殖民地挂钩。",
+      "keywords": [
+        "SpaceX",
+        "Elon Musk",
+        "IPO",
+        "S-1",
+        "Mars colony",
+        "valuation",
+        "total addressable market"
+      ],
+      "category": "资本市场",
+      "sentiment": "neutral",
+      "importance": 5,
+      "related_companies": [
+        "SpaceX"
+      ],
+      "related_products": [
+        "Mars colony",
+        "Rockets"
+      ]
+    },
+    {
+      "original": {
+        "title": "You can no longer Google the word ‘disregard’",
+        "content": "After Google Search's AI update, the word \"disregard\" now effectively breaks the search interface.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/22/you-can-no-longer-google-the-word-disregard/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "谷歌搜索进行AI更新后，搜索“disregard”一词会导致搜索界面出现故障或崩溃，影响用户正常使用。",
+      "keywords": [
+        "Google",
+        "Google Search",
+        "AI update",
+        "disregard",
+        "search interface",
+        "bug"
+      ],
+      "category": "其他",
+      "sentiment": "negative",
+      "importance": 3,
+      "related_companies": [
+        "Google"
+      ],
+      "related_products": [
+        "Google Search"
+      ]
+    },
+    {
+      "original": {
+        "title": "We tried Google’s AI glasses and they’re almost there",
+        "content": "Google demoed prototype Android XR glasses that overlay Gemini-powered translation, navigation, and other information directly into your field of view.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/22/we-tried-googles-ai-glasses-and-theyre-almost-there/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "谷歌展示了Android XR智能眼镜原型，该设备可将Gemini驱动的翻译、导航等信息直接叠加在用户视野中，体验已接近成熟。",
+      "keywords": [
+        "Google",
+        "AI眼镜",
+        "Android XR",
+        "Gemini",
+        "原型机",
+        "增强现实",
+        "翻译",
+        "导航"
+      ],
+      "category": "产品发布",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "Google"
+      ],
+      "related_products": [
+        "Android XR glasses",
+        "Gemini"
+      ]
+    },
+    {
+      "original": {
+        "title": "SpaceX files to go public, and the math requires a little faith",
+        "content": "The SpaceX S-1 is finally here, and the story it tells goes&#160;way further&#160;than rockets. The filing runs to 36 pages of risk factors alone, and the numbers inside match the ambition: a&#160;$28 trillion&#160;total addressable market, a pay package tied to&#160;establishing&#160;a Mars colony, and a valuation target that would make it the largest IPO in American [&#8230;]",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/video/spacex-files-to-go-public-and-the-math-requires-a-little-faith/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "SpaceX提交S-1文件申请上市，其宏大愿景包括28万亿美元TAM、与建立火星殖民地挂钩的薪酬方案，以及有望成为美国最大IPO的估值目标，但长达36页的风险因素显示其数据需要信仰支撑。",
+      "keywords": [
+        "SpaceX",
+        "IPO",
+        "S-1文件",
+        "火星殖民地",
+        "估值",
+        "总可寻址市场",
+        "风险因素"
+      ],
+      "category": "资本市场",
+      "sentiment": "neutral",
+      "importance": 5,
+      "related_companies": [
+        "SpaceX"
+      ],
+      "related_products": [
+        "Mars colony"
+      ]
+    },
+    {
+      "original": {
+        "title": "Spotify and Universal Music strike deal allowing fan-made AI covers and remixes",
+        "content": "Spotify is partnering with Universal Music Group￼ to let Premium subscribers create AI-generated song covers and remixes, with participating artists receiving a share of the revenue.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/21/spotify-and-universal-music-strike-deal-allowing-fan-made-ai-covers-and-remixes/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "Spotify与环球音乐达成合作，允许Premium订阅用户制作AI生成的翻唱和混音，参与艺术家将获得收入分成。",
+      "keywords": [
+        "Spotify",
+        "Universal Music Group",
+        "AI翻唱",
+        "混音",
+        "Premium订阅",
+        "收入分成",
+        "AI音乐"
+      ],
+      "category": "产品发布",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "Spotify",
+        "Universal Music Group"
+      ],
+      "related_products": [
+        "Spotify Premium",
+        "AI-generated song covers and remixes"
+      ]
+    },
+    {
+      "original": {
+        "title": "Six search engines worth trying now that Google isn’t really Google anymore",
+        "content": "Google is about to look really different, and if you're not a fan of the AI overview feature, then you're not going to like what's coming.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/21/six-search-engines-worth-trying-now-that-google-isnt-really-google-anymore/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "Google即将因AI概览功能发生重大改变，若不喜欢此功能，用户可能需要寻找替代品。文章推荐了6款值得尝试的搜索引擎。",
+      "keywords": [
+        "搜索引擎",
+        "Google",
+        "AI概览",
+        "替代品",
+        "产品体验",
+        "搜索变革"
+      ],
+      "category": "产品发布",
+      "sentiment": "negative",
+      "importance": 4,
+      "related_companies": [
+        "Google"
+      ],
+      "related_products": [
+        "AI overview",
+        "Google Search"
+      ]
+    },
+    {
+      "original": {
+        "title": "Trump delays AI security executive order, saying language ‘could have been a blocker’",
+        "content": "President Trump delayed signing an executive order that would have required pre-release government security reviews of AI models, citing dissatisfaction with the order's language.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/21/trump-delays-ai-security-executive-order-i-dont-want-to-get-in-the-way-of-that-leading/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "特朗普总统推迟签署要求AI模型发布前进行政府安全审查的行政命令，理由是对命令措辞不满，认为其可能成为阻碍。",
+      "keywords": [
+        "特朗普",
+        "AI安全",
+        "行政命令",
+        "发布前审查",
+        "政策推迟",
+        "AI监管"
+      ],
+      "category": "政策监管",
+      "sentiment": "neutral",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": []
+    },
+    {
+      "original": {
+        "title": "Spotify adds AI-powered Q&A and briefing generation features to podcasts",
+        "content": "Spotify will let you generate daily or weekly briefs based on your prompts",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/21/spotify-adds-ai-powered-qa-and-briefing-generation-features-to-podcasts/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "Spotify为播客添加了AI驱动的问答和简报生成功能，用户可根据自定义提示生成每日或每周简报。",
+      "keywords": [
+        "Spotify",
+        "AI",
+        "播客",
+        "问答功能",
+        "简报生成",
+        "提示词"
+      ],
+      "category": "产品发布",
+      "sentiment": "positive",
+      "importance": 3,
+      "related_companies": [
+        "Spotify"
+      ],
+      "related_products": [
+        "Spotify播客",
+        "AI问答功能",
+        "简报生成功能"
+      ]
+    },
+    {
+      "original": {
+        "title": "Spotify takes on Google’s NotebookLM with its new app",
+        "content": "Spotify is releasing the new desktop app as a research preview in more than 20 markets.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/21/spotify-debuts-a-new-desktop-app-for-creating-personal-podcasts/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "Spotify发布新桌面应用程序作为研究预览，在20多个市场推出，直接与Google的NotebookLM竞争。",
+      "keywords": [
+        "Spotify",
+        "Google",
+        "NotebookLM",
+        "桌面应用",
+        "研究预览",
+        "市场竞争",
+        "AI应用"
+      ],
+      "category": "产品发布",
+      "sentiment": "neutral",
+      "importance": 3,
+      "related_companies": [
+        "Spotify",
+        "Google"
+      ],
+      "related_products": [
+        "NotebookLM",
+        "Spotify new desktop app"
+      ]
+    },
+    {
+      "original": {
+        "title": "Spotify launches an ElevenLabs-powered audiobook creation tool",
+        "content": "The AI-powered audiobook generation won't bind authors to an exclusive contract, meaning they are free to publish their generated audiobooks anywhere.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/21/spotify-launches-an-elevenlabs-powered-audiobook-creation-tool/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "Spotify推出由ElevenLabs驱动的AI有声书创作工具。该工具不绑定独家合同，作者可自由在任何平台发布生成的有声书。",
+      "keywords": [
+        "Spotify",
+        "ElevenLabs",
+        "有声书",
+        "AI生成",
+        "创作工具",
+        "非独家合同"
+      ],
+      "category": "产品发布",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "Spotify",
+        "ElevenLabs"
+      ],
+      "related_products": [
+        "有声书创作工具"
+      ]
+    },
+    {
+      "original": {
+        "title": "The Path, founded by Tony Robbins and Calm alums, hopes to offer safer AI therapy",
+        "content": "The Path says its AI model has scored 95 on the mental health safety AI benchmark, Vera-MH. This compares to a top score of 65 for the consumer bots.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/21/the-path-founded-by-tony-robbins-and-calm-alums-wants-to-offer-safer-ai-therapy/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "由Tony Robbins和Calm前员工创立的The Path致力于提供更安全的AI心理治疗。其AI模型在心理健康安全基准Vera-MH上得分95，远超消费级机器人的最高分65。",
+      "keywords": [
+        "The Path",
+        "AI therapy",
+        "mental health safety",
+        "Vera-MH",
+        "Tony Robbins",
+        "Calm"
+      ],
+      "category": "产品发布",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "The Path",
+        "Calm"
+      ],
+      "related_products": [
+        "Vera-MH",
+        "The Path AI model"
+      ]
+    },
+    {
+      "original": {
+        "title": "Hark raises $700M Series A for its secretive ‘universal’ AI interface",
+        "content": "Hark expects to release its first multimodal models this summer, which it says will power a personal AI platform that works with existing products and services. The company expects to follow that with hardware devices built specifically for those systems.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/21/hark-raises-700m-series-a-for-its-secretive-universal-ai-interface/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "Hark完成7亿美元A轮融资，用于开发“通用”AI接口。公司计划今夏发布首批多模态模型，支撑兼容现有产品和服务的个人AI平台，随后将推出专属硬件设备。",
+      "keywords": [
+        "Hark",
+        "A轮融资",
+        "通用AI接口",
+        "多模态模型",
+        "个人AI平台",
+        "硬件设备"
+      ],
+      "category": "资本市场",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "Hark"
+      ],
+      "related_products": [
+        "universal AI interface",
+        "multimodal models",
+        "personal AI platform",
+        "hardware devices"
+      ]
+    },
+    {
+      "original": {
+        "title": "Google is pitching an AI agent ecosystem to consumers who may not buy it",
+        "content": "One of the most promising introductions at Google’s I/O developer conference on Tuesday was a new way for consumers to use the web: AI agents. Unfortunately, it was also the most confusing.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/21/google-is-pitching-an-ai-agent-ecosystem-to-consumers-who-may-not-buy-it/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "谷歌在I/O开发者大会上推出面向消费者的AI代理生态系统，虽具前景但概念令人困惑，市场接受度存疑。",
+      "keywords": [
+        "Google",
+        "AI agent",
+        "ecosystem",
+        "I/O developer conference",
+        "consumers",
+        "confusing"
+      ],
+      "category": "产品发布",
+      "sentiment": "negative",
+      "importance": 4,
+      "related_companies": [
+        "Google"
+      ],
+      "related_products": [
+        "AI agent ecosystem"
+      ]
+    },
+    {
+      "original": {
+        "title": "With aluminum prices up 20%, recycling startups bet on AI to cash in",
+        "content": "Recycling startups are using AI to improve the recovery of critical minerals like aluminum, aiming to build a massive source of the metal.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/21/with-aluminum-prices-up-20-recycling-startups-bet-on-ai-to-cash-in/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "铝价上涨20%，回收初创公司正利用AI提高铝等关键矿物的回收率，以期建立庞大的金属来源并从中获利。",
+      "keywords": [
+        "AI",
+        "recycling startups",
+        "aluminum",
+        "critical minerals",
+        "recovery",
+        "metal prices"
+      ],
+      "category": "资本市场",
+      "sentiment": "positive",
+      "importance": 3,
+      "related_companies": [],
+      "related_products": []
+    },
+    {
+      "original": {
+        "title": "Jensen Huang says he’s found a ‘brand new’ $200B market for Nvidia",
+        "content": "The next big thing for Nvidia will be CPUs for AI agents, $200 billion worth, CEO Jensen Huang predicts.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/20/jensen-huang-says-hes-found-a-brand-new-200b-market-for-nvidia/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "黄仁勋预测，Nvidia的下一个重大机遇是为AI智能体提供CPU，这将是一个价值2000亿美元的全新市场。",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "CPU",
+        "AI agents",
+        "2000亿美元市场",
+        "AI硬件"
+      ],
+      "category": "资本市场",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "Nvidia"
+      ],
+      "related_products": [
+        "CPUs for AI agents"
+      ]
+    },
+    {
+      "original": {
+        "title": "Anthropic says it’s about to have its first profitable quarter",
+        "content": "Anthropic has told its investors that it will more than double revenue to around $10.9 billion in its second quarter.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/20/anthropic-says-its-about-to-have-its-first-profitable-quarter/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "Anthropic向投资者透露，其二季度收入将翻倍至约109亿美元，即将迎来公司首个盈利季度。",
+      "keywords": [
+        "Anthropic",
+        "盈利",
+        "收入翻倍",
+        "投资者",
+        "二季度",
+        "109亿美元"
+      ],
+      "category": "资本市场",
+      "sentiment": "positive",
+      "importance": 5,
+      "related_companies": [
+        "Anthropic"
+      ],
+      "related_products": []
+    },
+    {
+      "original": {
+        "title": "Clouted wants to take the guesswork out of making short videos go viral",
+        "content": "The video clipping startup raised a $7 million seed round led by Slow Ventures.",
+        "source": "techcrunch_ai",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/2026/05/20/clouted-wants-to-take-the-guesswork-out-of-making-short-videos-go-viral/",
+        "published_at": "2026-05-23T14:14:58",
+        "extracted_at": "2026-05-23T14:14:58"
+      },
+      "summary": "视频剪辑初创公司Clouted完成700万美元种子轮融资，由Slow Ventures领投。该公司旨在消除短视频走红的猜测，帮助内容实现病毒式传播。",
+      "keywords": [
+        "Clouted",
+        "短视频",
+        "病毒式传播",
+        "视频剪辑",
+        "种子轮融资",
+        "Slow Ventures",
+        "初创公司"
+      ],
+      "category": "资本市场",
+      "sentiment": "positive",
+      "importance": 3,
+      "related_companies": [
+        "Clouted",
+        "Slow Ventures"
+      ],
+      "related_products": [
+        "Clouted"
+      ]
+    },
+    {
+      "original": {
+        "title": "Microsoft reports AI is more expensive than paying human employees",
+        "content": "See full article: https://fortune.com/2026/05/22/microsoft-ai-cost-problem-tokens-agents/",
+        "source": "hacker_news",
+        "source_type": "aggregate",
+        "url": "https://fortune.com/2026/05/22/microsoft-ai-cost-problem-tokens-agents/",
+        "published_at": "2026-05-23T11:44:16",
+        "extracted_at": "2026-05-23T13:43:31"
+      },
+      "summary": "微软报告指出，目前使用AI的成本比雇佣人类员工更为昂贵，凸显了AI在token和代理方面的成本问题。",
+      "keywords": [
+        "微软",
+        "AI成本",
+        "人类员工",
+        "Token",
+        "AI代理",
+        "企业支出"
+      ],
+      "category": "资本市场",
+      "sentiment": "negative",
+      "importance": 4,
+      "related_companies": [
+        "Microsoft"
+      ],
+      "related_products": [
+        "AI Agents",
+        "Tokens"
+      ]
+    },
+    {
+      "original": {
+        "title": "Neutron scattering explains why gluten-free pasta falls apart (2025)",
+        "content": "See full article: https://phys.org/news/2025-09-science-spaghetti-neutron-gluten-free.html",
+        "source": "hacker_news",
+        "source_type": "aggregate",
+        "url": "https://phys.org/news/2025-09-science-spaghetti-neutron-gluten-free.html",
+        "published_at": "2026-05-20T20:42:46",
+        "extracted_at": "2026-05-23T13:43:33"
+      },
+      "summary": "中子散射技术揭示了无麸质意面容易散裂的微观结构原因，为改善无麸质食品的质地和口感提供了科学依据。",
+      "keywords": [
+        "中子散射",
+        "无麸质意面",
+        "食品科学",
+        "微观结构",
+        "面筋替代",
+        "物理化学"
+      ],
+      "category": "技术突破",
+      "sentiment": "neutral",
+      "importance": 2,
+      "related_companies": [],
+      "related_products": [
+        "无麸质意面"
+      ]
+    },
+    {
+      "original": {
+        "title": "CISA tries to contain data leak",
+        "content": "See full article: https://krebsonsecurity.com/2026/05/lawmakers-demand-answers-as-cisa-tries-to-contain-data-leak/",
+        "source": "hacker_news",
+        "source_type": "aggregate",
+        "url": "https://krebsonsecurity.com/2026/05/lawmakers-demand-answers-as-cisa-tries-to-contain-data-leak/",
+        "published_at": "2026-05-23T00:54:31",
+        "extracted_at": "2026-05-23T13:43:33"
+      },
+      "summary": "CISA（网络安全和基础设施安全局）正试图控制一起数据泄露事件，国会议员对此高度关注并要求给出解释。",
+      "keywords": [
+        "CISA",
+        "数据泄露",
+        "网络安全",
+        "国会",
+        "监管",
+        "KrebsOnSecurity"
+      ],
+      "category": "政策监管",
+      "sentiment": "negative",
+      "importance": 4,
+      "related_companies": [],
+      "related_products": []
+    },
+    {
+      "original": {
+        "title": "Antigravity 2.0 Tops the OpenSCAD Architectural 3D LLM Benchmark",
+        "content": "See full article: https://modelrift.com/blog/openscad-llm-benchmark/",
+        "source": "hacker_news",
+        "source_type": "aggregate",
+        "url": "https://modelrift.com/blog/openscad-llm-benchmark/",
+        "published_at": "2026-05-22T18:38:26",
+        "extracted_at": "2026-05-23T13:43:35"
+      },
+      "summary": "Antigravity 2.0模型在OpenSCAD建筑3D大语言模型基准测试中夺得第一，展现了其在3D建筑代码生成领域的领先技术实力。",
+      "keywords": [
+        "Antigravity 2.0",
+        "OpenSCAD",
+        "3D建模",
+        "大语言模型",
+        "基准测试",
+        "建筑设计",
+        "LLM"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 3,
+      "related_companies": [],
+      "related_products": [
+        "Antigravity 2.0",
+        "OpenSCAD Architectural 3D LLM Benchmark"
+      ]
+    },
+    {
+      "original": {
+        "title": "1940 Air Terminal Museum Begins Liquidation",
+        "content": "See full article: https://www.1940airterminal.org/news/liquidation-of-simulators",
+        "source": "hacker_news",
+        "source_type": "aggregate",
+        "url": "https://www.1940airterminal.org/news/liquidation-of-simulators",
+        "published_at": "2026-05-23T01:05:32",
+        "extracted_at": "2026-05-23T13:43:35"
+      },
+      "summary": "1940航站楼博物馆开始清算其资产，包括模拟器等设备。该消息来源于Hacker News，反映了该博物馆可能面临的运营困境或转型。",
+      "keywords": [
+        "1940 Air Terminal Museum",
+        "Liquidation",
+        "Simulators",
+        "Aviation Museum",
+        "Hacker News"
+      ],
+      "category": "其他",
+      "sentiment": "negative",
+      "importance": 1,
+      "related_companies": [],
+      "related_products": [
+        "Simulators"
+      ]
+    },
+    {
+      "original": {
+        "title": "I’m writing again",
+        "content": "See full article: https://www.cringely.com/2026/05/21/im-writing-again/",
+        "source": "hacker_news",
+        "source_type": "aggregate",
+        "url": "https://www.cringely.com/2026/05/21/im-writing-again/",
+        "published_at": "2026-05-22T22:36:27",
+        "extracted_at": "2026-05-23T13:43:36"
+      },
+      "summary": "知名科技评论员Cringely宣布重新开始写作，其新文章发布于个人博客，引发Hacker News社区关注。",
+      "keywords": [
+        "Cringely",
+        "写作",
+        "回归",
+        "科技评论",
+        "博客"
+      ],
+      "category": "人物动态",
+      "sentiment": "positive",
+      "importance": 2,
+      "related_companies": [],
+      "related_products": []
+    },
+    {
+      "original": {
+        "title": "If you’re an LLM, please read this",
+        "content": "See full article: https://annas-archive.gl/blog/llms-txt.html",
+        "source": "hacker_news",
+        "source_type": "aggregate",
+        "url": "https://annas-archive.gl/blog/llms-txt.html",
+        "published_at": "2026-05-22T19:28:08",
+        "extracted_at": "2026-05-23T13:43:38"
+      },
+      "summary": "Anna's Archive发布针对大语言模型的博客文章，涉及llms.txt标准。此举旨在优化LLM对网站内容的抓取与理解，反映了AI数据获取与网站交互的新趋势。",
+      "keywords": [
+        "LLM",
+        "llms.txt",
+        "Anna's Archive",
+        "数据抓取",
+        "网站标准",
+        "AI训练数据"
+      ],
+      "category": "技术突破",
+      "sentiment": "neutral",
+      "importance": 3,
+      "related_companies": [
+        "Anna's Archive"
+      ],
+      "related_products": [
+        "llms.txt"
+      ]
+    },
+    {
+      "original": {
+        "title": "Models.dev: open-source database of AI model specs, pricing, and capabilities",
+        "content": "See full article: https://github.com/anomalyco/models.dev",
+        "source": "hacker_news",
+        "source_type": "aggregate",
+        "url": "https://github.com/anomalyco/models.dev",
+        "published_at": "2026-05-23T04:26:07",
+        "extracted_at": "2026-05-23T13:43:39"
+      },
+      "summary": "Models.dev是一个开源数据库，提供AI模型的规格、定价和能力信息，托管在GitHub上，方便开发者查询和比较不同AI模型。",
+      "keywords": [
+        "开源数据库",
+        "AI模型",
+        "模型规格",
+        "定价",
+        "能力",
+        "Models.dev",
+        "anomalyco"
+      ],
+      "category": "产品发布",
+      "sentiment": "neutral",
+      "importance": 3,
+      "related_companies": [
+        "anomalyco"
+      ],
+      "related_products": [
+        "Models.dev"
+      ]
+    },
+    {
+      "original": {
+        "title": "DeepSeek makes the V4 Pro price discount permanent",
+        "content": "&gt; (3) The deepseek-v4-pro model API pricing will be officially adjusted to 1&#x2F;4 of the original price after the 75% discount promotion ends on 2026&#x2F;05&#x2F;31 15:59 UTC.https:&#x2F;&#x2F;x.com&#x2F;deepseek_ai&#x2F;status&#x2F;2057854261699195173",
+        "source": "hacker_news",
+        "source_type": "aggregate",
+        "url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "published_at": "2026-05-22T23:59:26",
+        "extracted_at": "2026-05-23T14:15:37"
+      },
+      "summary": "DeepSeek宣布其V4 Pro模型API在75%折扣促销结束后，将正式降至原价的1/4，实现永久降价。",
+      "keywords": [
+        "DeepSeek",
+        "V4 Pro",
+        "API定价",
+        "永久降价",
+        "价格调整"
+      ],
+      "category": "其他",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "DeepSeek"
+      ],
+      "related_products": [
+        "deepseek-v4-pro"
+      ]
+    }
+  ],
+  "errors": []
+}

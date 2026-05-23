@@ -91,6 +91,8 @@ class DailyReport(BaseModel):
     sentiment_stats: Dict[str, int] = Field(default_factory=dict, description="情感统计")
     keyword_stats: List[Dict[str, Any]] = Field(default_factory=list, description="关键词统计")
     analysis_content: str = Field(default="", description="AI生成的日报分析内容")
+    
+    deep_analysis: Dict[str, str] = Field(default_factory=dict, description="深度分析内容")
 
 
 class CrawlerResult(BaseModel):

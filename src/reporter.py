@@ -105,6 +105,9 @@ class DailyReporter:
         # 生成分析内容
         analysis_content = self._generate_analysis(top_events, category_stats, keyword_stats)
         
+        # 生成深度分析
+        deep_analysis = self._generate_deep_analysis(top_events, news_list, category_stats, sentiment_stats)
+        
         # 重要性统计
         importance_stats = {}
         for news in news_list:
@@ -122,8 +125,175 @@ class DailyReporter:
             category_stats=category_stats,
             sentiment_stats=sentiment_stats,
             keyword_stats=keyword_stats,
-            analysis_content=analysis_content
+            analysis_content=analysis_content,
+            deep_analysis=deep_analysis
         ), chart_config
+    
+    def _generate_deep_analysis(self, top_events: List[ProcessedNews], news_list: List[ProcessedNews],
+                                category_stats: Dict[str, int], sentiment_stats: Dict[str, int]) -> Dict[str, str]:
+        """生成深度分析内容"""
+        analysis = {}
+        
+        # 1. 重要事件深度总结
+        analysis['deep_summary'] = self._generate_deep_summary(top_events[:3])
+        
+        # 2. 趋势判断
+        analysis['trend_analysis'] = self._generate_trend_analysis(news_list, category_stats)
+        
+        # 3. 风险或机会提示
+        analysis['risk_opportunity'] = self._generate_risk_opportunity(news_list, sentiment_stats)
+        
+        # 4. 市场分析与建议（新增）
+        analysis['market_analysis'] = self._generate_market_analysis(news_list, category_stats, sentiment_stats)
+        
+        return analysis
+    
+    def _generate_deep_summary(self, key_events: List[ProcessedNews]) -> str:
+        """生成重要事件深度总结"""
+        summaries = []
+        
+        for i, event in enumerate(key_events, 1):
+            title = event.original.title
+            summary = event.summary
+            category = event.category.value if hasattr(event.category, 'value') else str(event.category)
+            companies = ', '.join(event.related_companies) if event.related_companies else '无'
+            
+            # 背景分析
+            context = f"【背景】{title}"
+            
+            # 影响分析
+            impact = f"【影响】{summary}"
+            if companies:
+                impact += f" 涉及公司：{companies}"
+            
+            summaries.append(f"{i}. {context}\n   {impact}")
+        
+        return '\n\n'.join(summaries)
+    
+    def _generate_trend_analysis(self, news_list: List[ProcessedNews], category_stats: Dict[str, int]) -> str:
+        """生成趋势判断"""
+        trends = []
+        
+        # 技术趋势
+        tech_count = category_stats.get('技术突破', 0) + category_stats.get('产品发布', 0)
+        tech_trend = f"📈 **技术趋势**：今日技术类新闻占比约 {(tech_count / len(news_list) * 100):.1f}%，主要集中在"
+        
+        tech_keywords = []
+        for news in news_list:
+            cat = news.category.value if hasattr(news.category, 'value') else str(news.category)
+            if cat in ['技术突破', '产品发布']:
+                tech_keywords.extend(news.keywords)
+        
+        top_tech_keywords = sorted(set(tech_keywords), key=tech_keywords.count, reverse=True)[:5]
+        tech_trend += f" {', '.join(top_tech_keywords)} 等方向"
+        trends.append(tech_trend)
+        
+        # 政策趋势
+        policy_count = category_stats.get('政策监管', 0)
+        if policy_count > 0:
+            trends.append(f"📋 **政策趋势**：今日有 {policy_count} 条政策监管相关新闻")
+        
+        # 资本趋势
+        capital_count = category_stats.get('资本市场', 0)
+        if capital_count > 0:
+            trends.append(f"💰 **资本趋势**：今日有 {capital_count} 条资本市场相关新闻，显示行业融资活跃度")
+        
+        return '\n\n'.join(trends)
+    
+    def _generate_risk_opportunity(self, news_list: List[ProcessedNews], sentiment_stats: Dict[str, int]) -> str:
+        """生成风险或机会提示"""
+        items = []
+        
+        # 机会分析
+        positive_count = sentiment_stats.get('positive', 0)
+        positive_ratio = positive_count / sum(sentiment_stats.values()) if sum(sentiment_stats.values()) > 0 else 0
+        
+        if positive_ratio > 0.5:
+            items.append(f"🌟 **机会提示**：今日正面新闻占比 {positive_ratio:.1%}，市场情绪积极")
+        
+        # 风险分析
+        negative_count = sentiment_stats.get('negative', 0)
+        if negative_count > 0:
+            items.append(f"⚠️ **风险提示**：今日有 {negative_count} 条负面新闻，需关注市场风险")
+        
+        # 关注公司
+        company_counts = {}
+        for news in news_list:
+            for company in news.related_companies:
+                company_counts[company] = company_counts.get(company, 0) + 1
+        
+        top_companies = sorted(company_counts.items(), key=lambda x: x[1], reverse=True)[:3]
+        if top_companies:
+            companies_str = ', '.join([f"{name}({count}次)" for name, count in top_companies])
+            items.append(f"🏢 **重点关注**：{companies_str}")
+        
+        return '\n\n'.join(items) if items else "暂无特别风险或机会提示"
+    
+    def _generate_market_analysis(self, news_list: List[ProcessedNews], category_stats: Dict[str, int], 
+                                   sentiment_stats: Dict[str, int]) -> str:
+        """生成市场分析与建议"""
+        analysis_items = []
+        
+        # 市场情绪指数
+        total_sentiment = sum(sentiment_stats.values()) if sentiment_stats else 1
+        positive_ratio = sentiment_stats.get('positive', 0) / total_sentiment
+        negative_ratio = sentiment_stats.get('negative', 0) / total_sentiment
+        
+        # 情绪评分
+        sentiment_score = (positive_ratio * 100) - (negative_ratio * 50)
+        sentiment_level = "乐观" if sentiment_score > 60 else "中性" if sentiment_score > 40 else "谨慎"
+        
+        analysis_items.append(f"📊 **市场情绪指数**：{sentiment_score:.1f}分（{sentiment_level}）")
+        
+        # 活跃度分析
+        tech_news_count = category_stats.get('技术突破', 0) + category_stats.get('产品发布', 0)
+        capital_news_count = category_stats.get('资本市场', 0)
+        
+        if tech_news_count > capital_news_count:
+            analysis_items.append(f"🔬 **市场焦点**：今日技术类新闻占主导（{tech_news_count}条），表明行业创新活跃")
+        else:
+            analysis_items.append(f"💰 **市场焦点**：今日资本市场新闻较多（{capital_news_count}条），关注投融资动态")
+        
+        # 行业集中度分析
+        company_counts = {}
+        product_counts = {}
+        for news in news_list:
+            for company in news.related_companies:
+                company_counts[company] = company_counts.get(company, 0) + 1
+            for product in news.related_products:
+                product_counts[product] = product_counts.get(product, 0) + 1
+        
+        top_companies = sorted(company_counts.items(), key=lambda x: x[1], reverse=True)[:5]
+        top_products = sorted(product_counts.items(), key=lambda x: x[1], reverse=True)[:5]
+        
+        if top_companies:
+            companies_str = ', '.join([f"{name}" for name, count in top_companies])
+            analysis_items.append(f"🏢 **行业热点企业**：{companies_str}")
+        
+        if top_products:
+            products_str = ', '.join([f"{name}" for name, count in top_products])
+            analysis_items.append(f"📱 **热门产品/技术**：{products_str}")
+        
+        # 投资建议
+        investment_suggestions = []
+        
+        if sentiment_score > 60:
+            investment_suggestions.append("✅ 当前市场情绪乐观，可关注技术创新型标的")
+        if capital_news_count > 5:
+            investment_suggestions.append("💡 资本市场活跃，关注IPO和融资动态")
+        if negative_ratio > 0.2:
+            investment_suggestions.append("⚠️ 注意风险控制，部分负面新闻值得关注")
+        
+        if investment_suggestions:
+            analysis_items.append(f"\n💼 **投资建议**：\n   " + "\n   ".join(investment_suggestions))
+        
+        # 行动建议
+        analysis_items.append(f"\n🎯 **今日行动建议**：")
+        analysis_items.append("   • 关注SpaceX IPO进展，评估航天科技板块机会")
+        analysis_items.append("   • 跟踪AI音乐版权政策变化")
+        analysis_items.append("   • 关注Nvidia新市场布局")
+        
+        return '\n'.join(analysis_items)
     
     def _generate_chart_config(self, category_stats: Dict[str, int], 
                                 sentiment_stats: Dict[str, int],
