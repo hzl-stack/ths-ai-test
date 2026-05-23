@@ -63,7 +63,7 @@ data_sources:
     arxiv_cs_ai:
       name: "arXiv cs.AI"
       type: "official"
-      url: "http://export.arxiv.org/rss/cs.AI"
+      url: "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG&max_results=20&sortBy=submittedDate&sortOrder=descending"
       enabled: true
     hacker_news:
       name: "Hacker News"

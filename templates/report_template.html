@@ -4,77 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI舆情分析日报 - {{ report.report_date.strftime('%Y年%m月%d日') }}</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts-wordcloud@2.1.0/dist/echarts-wordcloud.min.js"></script>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
             padding: 40px 20px;
         }
-        
+
         .container {
             max-width: 1200px;
             margin: 0 auto;
         }
-        
+
         .header {
             background: white;
             padding: 30px 40px;
             border-radius: 20px 20px 0 0;
             box-shadow: 0 4px 20px rgba(0,0,0,0.1);
         }
-        
+
         .header h1 {
             color: #1a1a2e;
             font-size: 28px;
             margin-bottom: 5px;
         }
-        
+
         .header .meta {
             color: #666;
             font-size: 14px;
         }
-        
+
         .stats-bar {
             background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
             padding: 20px 40px;
             display: flex;
             gap: 40px;
         }
-        
+
         .stat-item {
             text-align: center;
         }
-        
+
         .stat-value {
             font-size: 28px;
             font-weight: bold;
             color: #667eea;
         }
-        
+
         .stat-label {
             font-size: 12px;
             color: #888;
             margin-top: 2px;
         }
-        
+
         .content {
             background: white;
             padding: 40px;
             border-radius: 0 0 20px 20px;
             box-shadow: 0 4px 20px rgba(0,0,0,0.1);
         }
-        
+
         .section {
             margin-bottom: 40px;
         }
-        
+
         .section-title {
             font-size: 20px;
             color: #1a1a2e;
@@ -82,7 +84,7 @@
             padding-left: 15px;
             border-left: 4px solid #667eea;
         }
-        
+
         .event-card {
             background: #f8f9fa;
             border-radius: 12px;
@@ -90,13 +92,13 @@
             margin-bottom: 15px;
             border-left: 4px solid #667eea;
         }
-        
+
         .event-card h3 {
             color: #1a1a2e;
             font-size: 16px;
             margin-bottom: 10px;
         }
-        
+
         .event-meta {
             font-size: 12px;
             color: #888;
@@ -104,17 +106,17 @@
             display: flex;
             gap: 15px;
         }
-        
+
         .event-summary {
             color: #555;
             font-size: 14px;
             line-height: 1.6;
         }
-        
+
         .importance {
             color: #f39c12;
         }
-        
+
         .sentiment {
             display: inline-block;
             padding: 2px 8px;
@@ -122,22 +124,22 @@
             font-size: 12px;
             font-weight: bold;
         }
-        
+
         .sentiment.positive {
             background: #d4edda;
             color: #155724;
         }
-        
+
         .sentiment.negative {
             background: #f8d7da;
             color: #721c24;
         }
-        
+
         .sentiment.neutral {
             background: #d1ecf1;
             color: #0c5460;
         }
-        
+
         .category-badge {
             display: inline-block;
             padding: 4px 12px;
@@ -148,13 +150,13 @@
             margin-right: 8px;
             margin-bottom: 8px;
         }
-        
+
         .category-stats {
             display: flex;
             flex-wrap: wrap;
             gap: 15px;
         }
-        
+
         .category-item {
             background: #f8f9fa;
             padding: 15px 20px;
@@ -162,25 +164,25 @@
             text-align: center;
             min-width: 120px;
         }
-        
+
         .category-name {
             font-size: 14px;
             color: #666;
             margin-bottom: 5px;
         }
-        
+
         .category-count {
             font-size: 24px;
             font-weight: bold;
             color: #667eea;
         }
-        
+
         .keyword-cloud {
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
         }
-        
+
         .keyword-tag {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
@@ -189,27 +191,53 @@
             font-size: 14px;
             transition: transform 0.2s;
         }
-        
+
         .keyword-tag:hover {
             transform: scale(1.05);
         }
-        
+
         .footer {
             text-align: center;
             padding: 20px;
             color: rgba(255,255,255,0.8);
             font-size: 12px;
         }
-        
+
         .related-items {
             margin-top: 10px;
             font-size: 12px;
             color: #666;
         }
-        
+
         .related-label {
             font-weight: bold;
             margin-right: 5px;
+        }
+
+        .chart-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .chart-container {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 15px;
+            min-height: 350px;
+        }
+
+        .chart-full {
+            grid-column: span 2;
+        }
+
+        @media (max-width: 768px) {
+            .chart-grid {
+                grid-template-columns: 1fr;
+            }
+            .chart-full {
+                grid-column: span 1;
+            }
         }
     </style>
 </head>
@@ -218,11 +246,11 @@
         <div class="header">
             <h1>AI舆情分析日报</h1>
             <div class="meta">
-                生成时间: {{ report.report_date.strftime('%Y年%m月%d日 %H:%M') }} | 
+                生成时间: {{ report.report_date.strftime('%Y年%m月%d日 %H:%M') }} |
                 数据来源: {{ report.total_news_count }}条新闻
             </div>
         </div>
-        
+
         <div class="stats-bar">
             <div class="stat-item">
                 <div class="stat-value">{{ report.total_news_count }}</div>
@@ -241,7 +269,7 @@
                 <div class="stat-label">分类数量</div>
             </div>
         </div>
-        
+
         <div class="content">
             <div class="section">
                 <h2 class="section-title">🔥 今日热点事件</h2>
@@ -250,7 +278,7 @@
                     <h3>{{ loop.index }}. {{ event.original.title }}</h3>
                     <div class="event-meta">
                         <span>来源: {{ event.original.source }}</span>
-                        <span class="importance">重要程度: {'★' * event.importance}{'☆' * (5 - event.importance)}</span>
+                        <span class="importance">重要程度: {% for i in range(event.importance) %}★{% endfor %}{% for i in range(5 - event.importance) %}☆{% endfor %}</span>
                         <span class="sentiment {{ event.sentiment.value }}">{{ event.sentiment.value }}</span>
                     </div>
                     <div class="event-summary">{{ event.summary }}</div>
@@ -269,50 +297,62 @@
                 </div>
                 {% endfor %}
             </div>
-            
+
             <div class="section">
-                <h2 class="section-title">📊 分类统计</h2>
-                <div class="category-stats">
-                    {% for category, count in report.category_stats.items() %}
-                    <div class="category-item">
-                        <div class="category-name">{{ category }}</div>
-                        <div class="category-count">{{ count }}</div>
+                <h2 class="section-title">📊 可视化分析</h2>
+                <div class="chart-grid">
+                    <div class="chart-container">
+                        <div id="category-pie-chart" style="width: 100%; height: 320px;"></div>
                     </div>
-                    {% endfor %}
-                </div>
-            </div>
-            
-            <div class="section">
-                <h2 class="section-title">💬 热点关键词</h2>
-                <div class="keyword-cloud">
-                    {% for item in report.keyword_stats %}
-                    <span class="keyword-tag">{{ item.keyword }} ({{ item.count }})</span>
-                    {% endfor %}
-                </div>
-            </div>
-            
-            <div class="section">
-                <h2 class="section-title">📈 情感分布</h2>
-                <div class="category-stats">
-                    <div class="category-item">
-                        <div class="category-name">正面</div>
-                        <div class="category-count" style="color: #28a745;">{{ report.sentiment_stats.positive }}</div>
+                    <div class="chart-container">
+                        <div id="sentiment-bar-chart" style="width: 100%; height: 320px;"></div>
                     </div>
-                    <div class="category-item">
-                        <div class="category-name">中性</div>
-                        <div class="category-count" style="color: #17a2b8;">{{ report.sentiment_stats.neutral }}</div>
+                    <div class="chart-container chart-full">
+                        <div id="keyword-wordcloud-chart" style="width: 100%; height: 350px;"></div>
                     </div>
-                    <div class="category-item">
-                        <div class="category-name">负面</div>
-                        <div class="category-count" style="color: #dc3545;">{{ report.sentiment_stats.negative }}</div>
+                    <div class="chart-container">
+                        <div id="importance-bar-chart" style="width: 100%; height: 320px;"></div>
+                    </div>
+                    <div class="chart-container">
+                        <div id="importance-donut-chart" style="width: 100%; height: 320px;"></div>
                     </div>
                 </div>
             </div>
         </div>
-        
+
         <div class="footer">
             AI舆情分析日报系统 | 数据仅供参考
         </div>
     </div>
+
+    <script>
+        var chartConfig = {{ chart_config | tojson | safe }};
+
+        var categoryPieChart = echarts.init(document.getElementById('category-pie-chart'));
+        categoryPieChart.setOption(chartConfig.category_pie);
+
+        var sentimentBarChart = echarts.init(document.getElementById('sentiment-bar-chart'));
+        sentimentBarChart.setOption(chartConfig.sentiment_bar);
+
+        var keywordWordcloudChart = echarts.init(document.getElementById('keyword-wordcloud-chart'));
+        keywordWordcloudChart.setOption(chartConfig.keyword_wordcloud);
+
+        var importanceBarChart = echarts.init(document.getElementById('importance-bar-chart'));
+        importanceBarChart.setOption(chartConfig.importance_bar);
+
+        var importanceDonutChart = echarts.init(document.getElementById('importance-donut-chart'));
+        var donutConfig = JSON.parse(JSON.stringify(chartConfig.category_pie));
+        donutConfig.series[0].radius = ["45%", "70%"];
+        donutConfig.title.text = "分类占比";
+        importanceDonutChart.setOption(donutConfig);
+
+        window.addEventListener('resize', function() {
+            categoryPieChart.resize();
+            sentimentBarChart.resize();
+            keywordWordcloudChart.resize();
+            importanceBarChart.resize();
+            importanceDonutChart.resize();
+        });
+    </script>
 </body>
 </html>

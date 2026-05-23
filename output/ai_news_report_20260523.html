@@ -4,77 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI舆情分析日报 - 2026年05月23日</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts-wordcloud@2.1.0/dist/echarts-wordcloud.min.js"></script>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
             padding: 40px 20px;
         }
-        
+
         .container {
             max-width: 1200px;
             margin: 0 auto;
         }
-        
+
         .header {
             background: white;
             padding: 30px 40px;
             border-radius: 20px 20px 0 0;
             box-shadow: 0 4px 20px rgba(0,0,0,0.1);
         }
-        
+
         .header h1 {
             color: #1a1a2e;
             font-size: 28px;
             margin-bottom: 5px;
         }
-        
+
         .header .meta {
             color: #666;
             font-size: 14px;
         }
-        
+
         .stats-bar {
             background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
             padding: 20px 40px;
             display: flex;
             gap: 40px;
         }
-        
+
         .stat-item {
             text-align: center;
         }
-        
+
         .stat-value {
             font-size: 28px;
             font-weight: bold;
             color: #667eea;
         }
-        
+
         .stat-label {
             font-size: 12px;
             color: #888;
             margin-top: 2px;
         }
-        
+
         .content {
             background: white;
             padding: 40px;
             border-radius: 0 0 20px 20px;
             box-shadow: 0 4px 20px rgba(0,0,0,0.1);
         }
-        
+
         .section {
             margin-bottom: 40px;
         }
-        
+
         .section-title {
             font-size: 20px;
             color: #1a1a2e;
@@ -82,7 +84,7 @@
             padding-left: 15px;
             border-left: 4px solid #667eea;
         }
-        
+
         .event-card {
             background: #f8f9fa;
             border-radius: 12px;
@@ -90,13 +92,13 @@
             margin-bottom: 15px;
             border-left: 4px solid #667eea;
         }
-        
+
         .event-card h3 {
             color: #1a1a2e;
             font-size: 16px;
             margin-bottom: 10px;
         }
-        
+
         .event-meta {
             font-size: 12px;
             color: #888;
@@ -104,17 +106,17 @@
             display: flex;
             gap: 15px;
         }
-        
+
         .event-summary {
             color: #555;
             font-size: 14px;
             line-height: 1.6;
         }
-        
+
         .importance {
             color: #f39c12;
         }
-        
+
         .sentiment {
             display: inline-block;
             padding: 2px 8px;
@@ -122,22 +124,22 @@
             font-size: 12px;
             font-weight: bold;
         }
-        
+
         .sentiment.positive {
             background: #d4edda;
             color: #155724;
         }
-        
+
         .sentiment.negative {
             background: #f8d7da;
             color: #721c24;
         }
-        
+
         .sentiment.neutral {
             background: #d1ecf1;
             color: #0c5460;
         }
-        
+
         .category-badge {
             display: inline-block;
             padding: 4px 12px;
@@ -148,13 +150,13 @@
             margin-right: 8px;
             margin-bottom: 8px;
         }
-        
+
         .category-stats {
             display: flex;
             flex-wrap: wrap;
             gap: 15px;
         }
-        
+
         .category-item {
             background: #f8f9fa;
             padding: 15px 20px;
@@ -162,25 +164,25 @@
             text-align: center;
             min-width: 120px;
         }
-        
+
         .category-name {
             font-size: 14px;
             color: #666;
             margin-bottom: 5px;
         }
-        
+
         .category-count {
             font-size: 24px;
             font-weight: bold;
             color: #667eea;
         }
-        
+
         .keyword-cloud {
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
         }
-        
+
         .keyword-tag {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
@@ -189,27 +191,53 @@
             font-size: 14px;
             transition: transform 0.2s;
         }
-        
+
         .keyword-tag:hover {
             transform: scale(1.05);
         }
-        
+
         .footer {
             text-align: center;
             padding: 20px;
             color: rgba(255,255,255,0.8);
             font-size: 12px;
         }
-        
+
         .related-items {
             margin-top: 10px;
             font-size: 12px;
             color: #666;
         }
-        
+
         .related-label {
             font-weight: bold;
             margin-right: 5px;
+        }
+
+        .chart-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .chart-container {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 15px;
+            min-height: 350px;
+        }
+
+        .chart-full {
+            grid-column: span 2;
+        }
+
+        @media (max-width: 768px) {
+            .chart-grid {
+                grid-template-columns: 1fr;
+            }
+            .chart-full {
+                grid-column: span 1;
+            }
         }
     </style>
 </head>
@@ -218,11 +246,11 @@
         <div class="header">
             <h1>AI舆情分析日报</h1>
             <div class="meta">
-                生成时间: 2026年05月23日 14:00 | 
+                生成时间: 2026年05月23日 14:12 |
                 数据来源: 8条新闻
             </div>
         </div>
-        
+
         <div class="stats-bar">
             <div class="stat-item">
                 <div class="stat-value">8</div>
@@ -241,7 +269,7 @@
                 <div class="stat-label">分类数量</div>
             </div>
         </div>
-        
+
         <div class="content">
             <div class="section">
                 <h2 class="section-title">🔥 今日热点事件</h2>
@@ -250,7 +278,7 @@
                     <h3>1. OpenAI发布GPT-5，性能提升300%</h3>
                     <div class="event-meta">
                         <span>来源: TechCrunch AI</span>
-                        <span class="importance">重要程度: {'★' * event.importance}{'☆' * (5 - event.importance)}</span>
+                        <span class="importance">重要程度: ★★★★★</span>
                         <span class="sentiment positive">positive</span>
                     </div>
                     <div class="event-summary">OpenAI今日正式发布GPT-5大型语言模型，声称在各项基准测试中性能提升300%，支持多模态理解和推理能力大幅增强。...</div>
@@ -272,7 +300,7 @@
                     <h3>2. 谷歌DeepMind推出新一代AlphaGo Zero</h3>
                     <div class="event-meta">
                         <span>来源: 量子位</span>
-                        <span class="importance">重要程度: {'★' * event.importance}{'☆' * (5 - event.importance)}</span>
+                        <span class="importance">重要程度: ★★★★★</span>
                         <span class="sentiment negative">negative</span>
                     </div>
                     <div class="event-summary">谷歌DeepMind宣布推出新一代AlphaGo Zero，采用全新的自监督学习架构，在围棋、国际象棋等领域达到超越人类的水平。...</div>
@@ -294,7 +322,7 @@
                     <h3>3. 微软宣布AI Copilot全面整合Office 365</h3>
                     <div class="event-meta">
                         <span>来源: TechCrunch AI</span>
-                        <span class="importance">重要程度: {'★' * event.importance}{'☆' * (5 - event.importance)}</span>
+                        <span class="importance">重要程度: ★★★★☆</span>
                         <span class="sentiment neutral">neutral</span>
                     </div>
                     <div class="event-summary">微软宣布将AI助手Copilot全面整合到Office 365套件中，包括Word、Excel、PowerPoint等应用，提升办公效率。...</div>
@@ -316,7 +344,7 @@
                     <h3>4. 国产大模型GLM-5.1发布，参数规模达1.2万亿</h3>
                     <div class="event-meta">
                         <span>来源: 量子位</span>
-                        <span class="importance">重要程度: {'★' * event.importance}{'☆' * (5 - event.importance)}</span>
+                        <span class="importance">重要程度: ★★★★☆</span>
                         <span class="sentiment positive">positive</span>
                     </div>
                     <div class="event-summary">智谱AI正式发布GLM-5.1大模型，参数规模达到1.2万亿，支持多语言理解和代码生成，性能达到国际领先水平。...</div>
@@ -338,7 +366,7 @@
                     <h3>5. 欧盟AI法案正式生效，严格监管生成式AI</h3>
                     <div class="event-meta">
                         <span>来源: Hacker News</span>
-                        <span class="importance">重要程度: {'★' * event.importance}{'☆' * (5 - event.importance)}</span>
+                        <span class="importance">重要程度: ★★★☆☆</span>
                         <span class="sentiment negative">negative</span>
                     </div>
                     <div class="event-summary">欧盟AI法案正式生效，对生成式AI实施严格监管，要求企业披露AI训练数据来源，确保算法透明度。...</div>
@@ -357,93 +385,62 @@
                 </div>
                 
             </div>
-            
+
             <div class="section">
-                <h2 class="section-title">📊 分类统计</h2>
-                <div class="category-stats">
-                    
-                    <div class="category-item">
-                        <div class="category-name">技术突破</div>
-                        <div class="category-count">2</div>
+                <h2 class="section-title">📊 可视化分析</h2>
+                <div class="chart-grid">
+                    <div class="chart-container">
+                        <div id="category-pie-chart" style="width: 100%; height: 320px;"></div>
                     </div>
-                    
-                    <div class="category-item">
-                        <div class="category-name">产品发布</div>
-                        <div class="category-count">2</div>
+                    <div class="chart-container">
+                        <div id="sentiment-bar-chart" style="width: 100%; height: 320px;"></div>
                     </div>
-                    
-                    <div class="category-item">
-                        <div class="category-name">政策监管</div>
-                        <div class="category-count">1</div>
+                    <div class="chart-container chart-full">
+                        <div id="keyword-wordcloud-chart" style="width: 100%; height: 350px;"></div>
                     </div>
-                    
-                    <div class="category-item">
-                        <div class="category-name">资本市场</div>
-                        <div class="category-count">1</div>
+                    <div class="chart-container">
+                        <div id="importance-bar-chart" style="width: 100%; height: 320px;"></div>
                     </div>
-                    
-                    <div class="category-item">
-                        <div class="category-name">人物动态</div>
-                        <div class="category-count">1</div>
-                    </div>
-                    
-                    <div class="category-item">
-                        <div class="category-name">其他</div>
-                        <div class="category-count">1</div>
-                    </div>
-                    
-                </div>
-            </div>
-            
-            <div class="section">
-                <h2 class="section-title">💬 热点关键词</h2>
-                <div class="keyword-cloud">
-                    
-                    <span class="keyword-tag">AI (8)</span>
-                    
-                    <span class="keyword-tag">大模型 (8)</span>
-                    
-                    <span class="keyword-tag">OpenAI发布GPT-5 (1)</span>
-                    
-                    <span class="keyword-tag">性能提升300% (1)</span>
-                    
-                    <span class="keyword-tag">谷歌DeepMind推出新一代AlphaGo Zero (1)</span>
-                    
-                    <span class="keyword-tag">微软宣布AI Copilot全面整合Office 365 (1)</span>
-                    
-                    <span class="keyword-tag">国产大模型GLM-5.1发布 (1)</span>
-                    
-                    <span class="keyword-tag">参数规模达1.2万亿 (1)</span>
-                    
-                    <span class="keyword-tag">欧盟AI法案正式生效 (1)</span>
-                    
-                    <span class="keyword-tag">严格监管生成式AI (1)</span>
-                    
-                </div>
-            </div>
-            
-            <div class="section">
-                <h2 class="section-title">📈 情感分布</h2>
-                <div class="category-stats">
-                    <div class="category-item">
-                        <div class="category-name">正面</div>
-                        <div class="category-count" style="color: #28a745;">3</div>
-                    </div>
-                    <div class="category-item">
-                        <div class="category-name">中性</div>
-                        <div class="category-count" style="color: #17a2b8;">2</div>
-                    </div>
-                    <div class="category-item">
-                        <div class="category-name">负面</div>
-                        <div class="category-count" style="color: #dc3545;">3</div>
+                    <div class="chart-container">
+                        <div id="importance-donut-chart" style="width: 100%; height: 320px;"></div>
                     </div>
                 </div>
             </div>
         </div>
-        
+
         <div class="footer">
             AI舆情分析日报系统 | 数据仅供参考
         </div>
     </div>
+
+    <script>
+        var chartConfig = {"category_pie": {"series": [{"avoidLabelOverlap": false, "data": [{"name": "\u6280\u672f\u7a81\u7834", "value": 2}, {"name": "\u4ea7\u54c1\u53d1\u5e03", "value": 2}, {"name": "\u653f\u7b56\u76d1\u7ba1", "value": 1}, {"name": "\u8d44\u672c\u5e02\u573a", "value": 1}, {"name": "\u4eba\u7269\u52a8\u6001", "value": 1}, {"name": "\u5176\u4ed6", "value": 1}], "itemStyle": {"borderColor": "#fff", "borderRadius": 10, "borderWidth": 2}, "label": {"formatter": "{b}: {c}", "show": true}, "radius": ["40%", "70%"], "type": "pie"}], "title": {"left": "center", "text": "\u65b0\u95fb\u5206\u7c7b\u5206\u5e03"}, "tooltip": {"formatter": "{b}: {c} ({d}%)", "trigger": "item"}}, "importance_bar": {"series": [{"data": [{"itemStyle": {"color": "#d4edda"}, "value": 0}, {"itemStyle": {"color": "#c3e6cb"}, "value": 2}, {"itemStyle": {"color": "#98d8c8"}, "value": 2}, {"itemStyle": {"color": "#66b3ff"}, "value": 2}, {"itemStyle": {"color": "#667eea"}, "value": 2}], "itemStyle": {"borderRadius": [4, 4, 0, 0]}, "type": "bar"}], "title": {"left": "center", "text": "\u91cd\u8981\u7a0b\u5ea6\u5206\u5e03"}, "tooltip": {"trigger": "axis"}, "xAxis": {"data": ["1\u661f", "2\u661f", "3\u661f", "4\u661f", "5\u661f"], "type": "category"}, "yAxis": {"type": "value"}}, "keyword_wordcloud": {"series": [{"data": [{"name": "AI", "value": 80}, {"name": "\u5927\u6a21\u578b", "value": 80}, {"name": "OpenAI\u53d1\u5e03GPT-5", "value": 10}, {"name": "\u6027\u80fd\u63d0\u5347300%", "value": 10}, {"name": "\u8c37\u6b4cDeepMind\u63a8\u51fa\u65b0\u4e00\u4ee3AlphaGo Zero", "value": 10}, {"name": "\u5fae\u8f6f\u5ba3\u5e03AI Copilot\u5168\u9762\u6574\u5408Office 365", "value": 10}, {"name": "\u56fd\u4ea7\u5927\u6a21\u578bGLM-5.1\u53d1\u5e03", "value": 10}, {"name": "\u53c2\u6570\u89c4\u6a21\u8fbe1.2\u4e07\u4ebf", "value": 10}, {"name": "\u6b27\u76dfAI\u6cd5\u6848\u6b63\u5f0f\u751f\u6548", "value": 10}, {"name": "\u4e25\u683c\u76d1\u7ba1\u751f\u6210\u5f0fAI", "value": 10}], "drawOutOfBound": false, "gridSize": 8, "height": "80%", "left": "center", "rotationRange": [-45, 45], "rotationStep": 15, "shape": "circle", "sizeRange": [14, 60], "textStyle": {"color": "random", "fontFamily": "sans-serif", "fontWeight": "bold"}, "top": "20%", "type": "wordCloud", "width": "90%"}], "title": {"left": "center", "text": "\u70ed\u70b9\u5173\u952e\u8bcd"}, "tooltip": {"formatter": "{b}: {c}\u6b21", "show": true}}, "sentiment_bar": {"series": [{"data": [{"itemStyle": {"color": "#28a745"}, "value": 3}, {"itemStyle": {"color": "#17a2b8"}, "value": 2}, {"itemStyle": {"color": "#dc3545"}, "value": 3}], "itemStyle": {"borderRadius": [4, 4, 0, 0]}, "type": "bar"}], "title": {"left": "center", "text": "\u60c5\u611f\u5206\u5e03"}, "tooltip": {"trigger": "axis"}, "xAxis": {"data": ["\u6b63\u9762", "\u4e2d\u6027", "\u8d1f\u9762"], "type": "category"}, "yAxis": {"type": "value"}}};
+
+        var categoryPieChart = echarts.init(document.getElementById('category-pie-chart'));
+        categoryPieChart.setOption(chartConfig.category_pie);
+
+        var sentimentBarChart = echarts.init(document.getElementById('sentiment-bar-chart'));
+        sentimentBarChart.setOption(chartConfig.sentiment_bar);
+
+        var keywordWordcloudChart = echarts.init(document.getElementById('keyword-wordcloud-chart'));
+        keywordWordcloudChart.setOption(chartConfig.keyword_wordcloud);
+
+        var importanceBarChart = echarts.init(document.getElementById('importance-bar-chart'));
+        importanceBarChart.setOption(chartConfig.importance_bar);
+
+        var importanceDonutChart = echarts.init(document.getElementById('importance-donut-chart'));
+        var donutConfig = JSON.parse(JSON.stringify(chartConfig.category_pie));
+        donutConfig.series[0].radius = ["45%", "70%"];
+        donutConfig.title.text = "分类占比";
+        importanceDonutChart.setOption(donutConfig);
+
+        window.addEventListener('resize', function() {
+            categoryPieChart.resize();
+            sentimentBarChart.resize();
+            keywordWordcloudChart.resize();
+            importanceBarChart.resize();
+            importanceDonutChart.resize();
+        });
+    </script>
 </body>
 </html>

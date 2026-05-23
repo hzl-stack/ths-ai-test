@@ -31,32 +31,32 @@ class DailyReporter:
     def generate_report(self):
         """生成日报"""
         logger.info("开始生成日报...")
-        
+
         # 加载分析结果
         analyzed_files = list(self.output_path.glob("analyzed_*.json"))
         if not analyzed_files:
             logger.warning("未找到分析结果文件")
             return
-        
+
         latest_file = max(analyzed_files, key=lambda f: f.stat().st_mtime)
         logger.info(f"加载分析结果: {latest_file}")
-        
+
         data = load_json(str(latest_file))
         if not data:
             logger.error("加载分析结果失败")
             return
-        
+
         processed_news = self._parse_results(data.get('results', []))
-        
+
         # 生成日报内容
-        report = self._generate_report_content(processed_news)
-        
+        report, chart_config = self._generate_report_content(processed_news)
+
         # 生成HTML报告
-        html_content = self._render_html(report)
-        
+        html_content = self._render_html(report, chart_config)
+
         # 保存报告
         self._save_report(html_content, report)
-        
+
         logger.info("日报生成完成")
     
     def _parse_results(self, results: List[Dict[str, Any]]) -> List[ProcessedNews]:
@@ -105,6 +105,15 @@ class DailyReporter:
         # 生成分析内容
         analysis_content = self._generate_analysis(top_events, category_stats, keyword_stats)
         
+        # 重要性统计
+        importance_stats = {}
+        for news in news_list:
+            imp = news.importance
+            importance_stats[imp] = importance_stats.get(imp, 0) + 1
+        
+        # 生成图表配置
+        chart_config = self._generate_chart_config(category_stats, sentiment_stats, keyword_stats, importance_stats)
+
         return DailyReport(
             report_date=datetime.now(),
             total_news_count=len(news_list),
@@ -114,7 +123,106 @@ class DailyReporter:
             sentiment_stats=sentiment_stats,
             keyword_stats=keyword_stats,
             analysis_content=analysis_content
-        )
+        ), chart_config
+    
+    def _generate_chart_config(self, category_stats: Dict[str, int], 
+                                sentiment_stats: Dict[str, int],
+                                keyword_stats: List[Dict[str, Any]],
+                                importance_stats: Dict[int, int]) -> Dict[str, Any]:
+        """生成ECharts图表配置"""
+        
+        # 分类饼图配置
+        category_pie_config = {
+            "title": {"text": "新闻分类分布", "left": "center"},
+            "tooltip": {"trigger": "item", "formatter": "{b}: {c} ({d}%)"},
+            "series": [{
+                "type": "pie",
+                "radius": ["40%", "70%"],
+                "avoidLabelOverlap": False,
+                "itemStyle": {
+                    "borderRadius": 10,
+                    "borderColor": "#fff",
+                    "borderWidth": 2
+                },
+                "label": {"show": True, "formatter": "{b}: {c}"},
+                "data": [
+                    {"name": cat, "value": count}
+                    for cat, count in category_stats.items()
+                ]
+            }]
+        }
+        
+        # 情感柱状图配置
+        sentiment_bar_config = {
+            "title": {"text": "情感分布", "left": "center"},
+            "tooltip": {"trigger": "axis"},
+            "xAxis": {"type": "category", "data": ["正面", "中性", "负面"]},
+            "yAxis": {"type": "value"},
+            "series": [{
+                "type": "bar",
+                "data": [
+                    {"value": sentiment_stats.get("positive", 0), "itemStyle": {"color": "#28a745"}},
+                    {"value": sentiment_stats.get("neutral", 0), "itemStyle": {"color": "#17a2b8"}},
+                    {"value": sentiment_stats.get("negative", 0), "itemStyle": {"color": "#dc3545"}}
+                ],
+                "itemStyle": {"borderRadius": [4, 4, 0, 0]}
+            }]
+        }
+        
+        # 关键词词云配置
+        keyword_wordcloud_config = {
+            "title": {"text": "热点关键词", "left": "center"},
+            "tooltip": {"show": True, "formatter": "{b}: {c}次"},
+            "series": [{
+                "type": "wordCloud",
+                "shape": "circle",
+                "left": "center",
+                "top": "20%",
+                "width": "90%",
+                "height": "80%",
+                "sizeRange": [14, 60],
+                "rotationRange": [-45, 45],
+                "rotationStep": 15,
+                "gridSize": 8,
+                "drawOutOfBound": False,
+                "textStyle": {
+                    "fontFamily": "sans-serif",
+                    "fontWeight": "bold",
+                    "color": "random"
+                },
+                "data": [
+                    {"name": item["keyword"], "value": item["count"] * 10}
+                    for item in keyword_stats[:20]
+                ]
+            }]
+        }
+        
+        # 重要性分布图配置
+        importance_colors = ["#d4edda", "#c3e6cb", "#98d8c8", "#66b3ff", "#667eea"]
+        importance_data = [importance_stats.get(i, 0) for i in range(1, 6)]
+        importance_bar_config = {
+            "title": {"text": "重要程度分布", "left": "center"},
+            "tooltip": {"trigger": "axis"},
+            "xAxis": {"type": "category", "data": ["1星", "2星", "3星", "4星", "5星"]},
+            "yAxis": {"type": "value"},
+            "series": [{
+                "type": "bar",
+                "data": [
+                    {"value": importance_data[i], "itemStyle": {"color": importance_colors[i]}}
+                    for i in range(5)
+                ],
+                "itemStyle": {
+                    "borderRadius": [4, 4, 0, 0]
+                }
+            }]
+        }
+        
+        return {
+            "category_pie": category_pie_config,
+            "sentiment_bar": sentiment_bar_config,
+            "keyword_wordcloud": keyword_wordcloud_config,
+            "importance_bar": importance_bar_config
+        }
     
     def _generate_analysis(self, top_events: List[ProcessedNews], 
                           category_stats: Dict[str, int],
@@ -144,10 +252,10 @@ class DailyReporter:
         
         return '\n'.join(analysis)
     
-    def _render_html(self, report: DailyReport) -> str:
+    def _render_html(self, report: DailyReport, chart_config: Dict[str, Any]) -> str:
         """渲染HTML报告"""
         template = self.env.get_template('report_template.html')
-        return template.render(report=report)
+        return template.render(report=report, chart_config=chart_config)
     
     def _save_report(self, html_content: str, report: DailyReport):
         """保存报告"""

@@ -6,3 +6,115 @@
 2026-05-23 14:06:41,921 - crawler - INFO - 成功抓取 9 条新闻
 2026-05-23 14:06:41,922 - crawler - INFO - 开始抓取 RSS: techcrunch_ai
 2026-05-23 14:06:42,541 - crawler - INFO - 成功抓取 20 条新闻
+2026-05-23 14:14:19,867 - crawler - INFO - 开始抓取 RSS: qbitai
+2026-05-23 14:14:20,105 - crawler - INFO - 成功抓取 10 条新闻
+2026-05-23 14:14:20,106 - crawler - INFO - 开始抓取 arXiv
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - WARNING - 解析论文条目失败: 1 validation error for NewsItem
+content
+  Value error, 内容不能为空 [type=value_error, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+2026-05-23 14:14:21,216 - crawler - INFO - 成功抓取 0 条论文
+2026-05-23 14:14:21,216 - crawler - INFO - 开始抓取 Hacker News
+2026-05-23 14:14:57,924 - crawler - INFO - 成功抓取 8 条新闻
+2026-05-23 14:14:57,926 - crawler - INFO - 开始抓取 RSS: techcrunch_ai
+2026-05-23 14:14:58,931 - crawler - INFO - 成功抓取 20 条新闻
+2026-05-23 14:15:27,249 - crawler - INFO - 开始抓取 RSS: qbitai
+2026-05-23 14:15:27,372 - crawler - INFO - 成功抓取 10 条新闻
+2026-05-23 14:15:27,372 - crawler - INFO - 开始抓取 arXiv
+2026-05-23 14:15:27,905 - crawler - INFO - 成功抓取 0 条论文
+2026-05-23 14:15:27,905 - crawler - INFO - 开始抓取 Hacker News
+2026-05-23 14:15:37,243 - crawler - INFO - 成功抓取 8 条新闻
+2026-05-23 14:15:37,244 - crawler - INFO - 开始抓取 RSS: techcrunch_ai
+2026-05-23 14:15:37,426 - crawler - INFO - 成功抓取 20 条新闻
+2026-05-23 14:16:04,049 - crawler - INFO - 开始抓取 RSS: qbitai
+2026-05-23 14:16:04,167 - crawler - INFO - 成功抓取 10 条新闻
+2026-05-23 14:16:04,168 - crawler - INFO - 开始抓取 arXiv
+2026-05-23 14:16:04,898 - crawler - INFO - 成功抓取 20 条论文
+2026-05-23 14:16:04,899 - crawler - INFO - 开始抓取 Hacker News
+2026-05-23 14:16:13,980 - crawler - INFO - 成功抓取 8 条新闻
+2026-05-23 14:16:13,981 - crawler - INFO - 开始抓取 RSS: techcrunch_ai
+2026-05-23 14:16:14,150 - crawler - INFO - 成功抓取 20 条新闻
+2026-05-23 14:16:20,834 - crawler - INFO - 开始抓取 RSS: qbitai
+2026-05-23 14:16:20,954 - crawler - INFO - 成功抓取 10 条新闻
+2026-05-23 14:16:20,955 - crawler - INFO - 开始抓取 arXiv
+2026-05-23 14:16:21,592 - crawler - INFO - 成功抓取 20 条论文
+2026-05-23 14:16:21,593 - crawler - INFO - 开始抓取 Hacker News
+2026-05-23 14:16:29,955 - crawler - INFO - 成功抓取 8 条新闻
+2026-05-23 14:16:29,956 - crawler - INFO - 开始抓取 RSS: techcrunch_ai
+2026-05-23 14:16:30,368 - crawler - INFO - 成功抓取 20 条新闻

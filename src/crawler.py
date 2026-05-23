@@ -118,38 +118,104 @@ class RSSCrawler(BaseCrawler):
             extracted_at=datetime.now()
         )
 
-class ArxivCrawler(RSSCrawler):
-    """arXiv RSS爬虫"""
+class ArxivCrawler(BaseCrawler):
+    """arXiv Atom API爬虫"""
+
+    async def fetch(self) -> CrawlerResult:
+        logger.info(f"开始抓取 arXiv")
+        
+        try:
+            headers = {'User-Agent': self.user_agent}
+            async with httpx.AsyncClient(timeout=self.timeout, follow_redirects=True) as client:
+                response = await client.get(self.url, headers=headers)
+                response.raise_for_status()
+                
+                raw_content = response.text
+                self.save_raw_response(raw_content, "xml")
+                
+                news_items = self._parse_atom_response(raw_content)
+                
+                logger.info(f"成功抓取 {len(news_items)} 条论文")
+                return CrawlerResult(
+                    source=self.source_name,
+                    success=True,
+                    news_count=len(news_items),
+                    raw_data=news_items
+                )
+                
+        except Exception as e:
+            logger.error(f"抓取失败: {e}")
+            return CrawlerResult(
+                source=self.source_name,
+                success=False,
+                error_message=str(e)
+            )
     
-    def _parse_entry(self, entry: dict) -> Optional[NewsItem]:
-        """解析arXiv条目"""
-        title = entry.get('title', '').strip()
-        if not title:
-            return None
-        
-        summary = entry.get('summary', '').strip()
-        # arXiv摘要包含作者信息，需要清理
-        content = summary[:2000]
-        
-        url = entry.get('link', '')
-        if not url:
-            return None
-        
-        published_at = datetime.now()
-        if hasattr(entry, 'published'):
-            published_at = format_datetime(entry.published)
-        
-        source_type = SourceType(self.source_type)
-        
-        return NewsItem(
-            title=title,
-            content=content,
-            source=self.source_name,
-            source_type=source_type,
-            url=url,
-            published_at=published_at,
-            extracted_at=datetime.now()
-        )
+    def _parse_atom_response(self, xml_content: str) -> List[NewsItem]:
+        """解析Atom格式响应"""
+        from xml.etree import ElementTree as ET
+
+        news_items = []
+
+        try:
+            root = ET.fromstring(xml_content)
+            ns = {'atom': 'http://www.w3.org/2005/Atom'}
+
+            for entry in root.findall('atom:entry', ns):
+                try:
+                    title = entry.find('atom:title', ns)
+                    title_text = title.text.strip() if title is not None and title.text else ''
+
+                    if not title_text:
+                        continue
+
+                    summary_elem = entry.find('atom:summary', ns)
+                    summary_text = summary_elem.text.strip() if summary_elem is not None and summary_elem.text else ''
+
+                    if not summary_text:
+                        content_elem = entry.find('atom:content', ns)
+                        summary_text = content_elem.text.strip() if content_elem is not None and content_elem.text else ''
+
+                    link_elem = entry.find("atom:link[@rel='alternate']", ns)
+                    if link_elem is None:
+                        for link in entry.findall('atom:link', ns):
+                            if link.get('type') == 'text/html':
+                                link_elem = link
+                                break
+
+                    url = link_elem.get('href', '') if link_elem is not None else ''
+
+                    published_elem = entry.find('atom:published', ns)
+                    updated_elem = entry.find('atom:updated', ns)
+
+                    published_at = datetime.now()
+                    if published_elem is not None and published_elem.text:
+                        published_at = format_datetime(published_elem.text)
+                    elif updated_elem is not None and updated_elem.text:
+                        published_at = format_datetime(updated_elem.text)
+
+                    source_type = SourceType(self.source_type)
+
+                    content = summary_text[:2000] if summary_text else 'No summary available'
+
+                    news_items.append(NewsItem(
+                        title=title_text,
+                        content=content,
+                        source=self.source_name,
+                        source_type=source_type,
+                        url=url,
+                        published_at=published_at,
+                        extracted_at=datetime.now()
+                    ))
+
+                except Exception as e:
+                    logger.warning(f"解析论文条目失败: {e}")
+                    continue
+
+        except Exception as e:
+            logger.error(f"解析Atom响应失败: {e}")
+
+        return news_items
 
 class HackerNewsCrawler(BaseCrawler):
     """Hacker News API爬虫"""

@@ -5,3 +5,27 @@
 2026-05-23 13:59:47,218 - cleaner - INFO - 处理文件: hacker_news_20260523_134218.json
 2026-05-23 13:59:47,220 - cleaner - INFO - 清洗后的数据已保存到: data/processed/cleaned_20260523_135947.json
 2026-05-23 13:59:47,220 - cleaner - INFO - 清洗完成，共 28 条数据
+2026-05-23 14:16:30,370 - cleaner - INFO - 开始清洗所有数据
+2026-05-23 14:16:30,370 - cleaner - INFO - 处理文件: qbitai_20260523_140632.json
+2026-05-23 14:16:30,370 - cleaner - INFO - 处理文件: arxiv_cs_ai_20260523_141604.json
+2026-05-23 14:16:30,372 - cleaner - INFO - 处理文件: qbitai_20260523_141604.json
+2026-05-23 14:16:30,372 - cleaner - INFO - 处理文件: techcrunch_ai_20260523_141458.json
+2026-05-23 14:16:30,373 - cleaner - INFO - 处理文件: techcrunch_ai_20260523_141614.json
+2026-05-23 14:16:30,374 - cleaner - INFO - 处理文件: techcrunch_ai_20260523_140642.json
+2026-05-23 14:16:30,375 - cleaner - INFO - 处理文件: hacker_news_20260523_134339.json
+2026-05-23 14:16:30,375 - cleaner - INFO - 处理文件: hacker_news_20260523_141537.json
+2026-05-23 14:16:30,375 - cleaner - INFO - 处理文件: qbitai_20260523_141527.json
+2026-05-23 14:16:30,376 - cleaner - INFO - 处理文件: qbitai_20260523_134325.json
+2026-05-23 14:16:30,376 - cleaner - INFO - 处理文件: techcrunch_ai_20260523_134339.json
+2026-05-23 14:16:30,377 - cleaner - INFO - 处理文件: techcrunch_ai_20260523_141537.json
+2026-05-23 14:16:30,378 - cleaner - INFO - 处理文件: hacker_news_20260523_141629.json
+2026-05-23 14:16:30,378 - cleaner - INFO - 处理文件: hacker_news_20260523_141613.json
+2026-05-23 14:16:30,378 - cleaner - INFO - 处理文件: qbitai_20260523_141420.json
+2026-05-23 14:16:30,378 - cleaner - INFO - 处理文件: qbitai_20260523_141620.json
+2026-05-23 14:16:30,378 - cleaner - INFO - 处理文件: arxiv_cs_ai_20260523_141621.json
+2026-05-23 14:16:30,380 - cleaner - INFO - 处理文件: techcrunch_ai_20260523_141630.json
+2026-05-23 14:16:30,380 - cleaner - INFO - 处理文件: hacker_news_20260523_141457.json
+2026-05-23 14:16:30,381 - cleaner - INFO - 处理文件: hacker_news_20260523_140641.json
+2026-05-23 14:16:30,381 - cleaner - INFO - 处理文件: hacker_news_20260523_134218.json
+2026-05-23 14:16:30,392 - cleaner - INFO - 清洗后的数据已保存到: data/processed/cleaned_20260523_141630.json
+2026-05-23 14:16:30,392 - cleaner - INFO - 清洗完成，共 49 条数据
