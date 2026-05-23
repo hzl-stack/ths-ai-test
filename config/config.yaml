@@ -1,0 +1,46 @@
+system:
+  name: "AI舆情分析日报系统"
+  version: "1.0.0"
+  language: "zh-CN"
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  output: "output"
+  templates: "templates"
+
+crawler:
+  timeout: 30
+  max_retries: 3
+  retry_delay: 2
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+  batch_size: 10
+
+cleaner:
+  min_content_length: 50
+  max_title_length: 500
+  duplicate_threshold: 0.85
+
+analyzer:
+  batch_size: 5
+  api_timeout: 60
+  max_retries: 3
+
+report:
+  top_events_count: 5
+  max_summary_length: 100
+  categories:
+    - "技术突破"
+    - "产品发布"
+    - "政策监管"
+    - "资本市场"
+    - "人物动态"
+    - "其他"
+  sentiments:
+    - "positive"
+    - "negative"
+    - "neutral"
+
+data_sources:
+  enabled: []
+  sources: {}
