@@ -42,5 +42,34 @@ report:
     - "neutral"
 
 data_sources:
-  enabled: []
-  sources: {}
+  enabled:
+    - qbitai
+    - arxiv_cs_ai
+    - hacker_news
+    - techcrunch_ai
+  sources:
+    jiqizhixin:
+      name: "机器之心"
+      type: "media"
+      url: "https://www.jiqizhixin.com/"
+      enabled: false
+    qbitai:
+      name: "量子位"
+      type: "media"
+      url: "https://www.qbitai.com/rss"
+      enabled: true
+    arxiv_cs_ai:
+      name: "arXiv cs.AI"
+      type: "official"
+      url: "https://arxiv.org/rss/cs.AI"
+      enabled: true
+    hacker_news:
+      name: "Hacker News"
+      type: "aggregate"
+      url: "https://hacker-news.firebaseio.com/v0/"
+      enabled: true
+    techcrunch_ai:
+      name: "TechCrunch AI"
+      type: "aggregate"
+      url: "https://techcrunch.com/category/artificial-intelligence/feed"
+      enabled: true
