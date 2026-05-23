@@ -109,21 +109,34 @@ class GLMAnalyzer:
             "Content-Type": "application/json",
             "Authorization": f"Bearer {self.api_key}"
         }
-        
+
+        api_url = self.api_base_url.rstrip('/')
+        if not api_url.endswith('/chat/completions'):
+            api_url += '/chat/completions'
+
         data = {
             "model": self.model_name,
             "messages": [{"role": "user", "content": prompt}],
-            "max_tokens": 1024,
-            "temperature": 0.3
+            "max_tokens": 2048,
+            "temperature": 0.1
         }
-        
-        response = requests.post(self.api_base_url, headers=headers, json=data, timeout=60)
+
+        response = requests.post(api_url, headers=headers, json=data, timeout=120)
         response.raise_for_status()
-        
+
         result = response.json()
         if "choices" in result and result["choices"]:
-            return result["choices"][0]["message"]["content"]
-        
+            message = result["choices"][0].get("message", {})
+            content = message.get("content", "").strip()
+            if not content:
+                reasoning = message.get("reasoning_content", "").strip()
+                if reasoning:
+                    content = reasoning
+
+            if content:
+                return content
+
+        logger.warning(f"API响应格式异常: {result}")
         return None
     
     def _build_prompt(self, item: Dict[str, Any]) -> str:
@@ -157,7 +170,14 @@ class GLMAnalyzer:
     def _parse_response(self, item: Dict[str, Any], response_text: str) -> Optional[ProcessedNews]:
         """解析GLM响应"""
         try:
-            data = json.loads(response_text)
+            # 移除markdown代码块标记
+            cleaned_text = response_text.strip()
+            if cleaned_text.startswith('```'):
+                lines = cleaned_text.split('\n')
+                cleaned_lines = [line for line in lines if not line.startswith('```')]
+                cleaned_text = '\n'.join(cleaned_lines).strip()
+
+            data = json.loads(cleaned_text)
             
             original = NewsItem(
                 title=item['title'],

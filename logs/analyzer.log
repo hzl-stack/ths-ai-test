@@ -43,3 +43,404 @@
 2026-05-23 14:17:26,695 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
 2026-05-23 14:17:28,884 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
 2026-05-23 14:17:29,042 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:31,217 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:33,411 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:33,486 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:35,569 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:37,758 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:37,758 - analyzer - INFO - 处理批次 4/10
+2026-05-23 14:17:37,833 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:40,020 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:42,109 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:42,189 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:44,378 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:46,581 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:46,773 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:48,864 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:51,044 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:51,137 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:53,229 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:55,326 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:55,508 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:57,681 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:59,857 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:17:59,858 - analyzer - INFO - 处理批次 5/10
+2026-05-23 14:17:59,941 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:02,114 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:04,302 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:04,479 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:06,655 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:08,825 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:09,009 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:11,190 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:13,374 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:13,565 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:15,744 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:17,833 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:18,014 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:20,198 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:22,369 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:22,369 - analyzer - INFO - 处理批次 6/10
+2026-05-23 14:18:22,550 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:24,760 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:26,939 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:27,024 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:29,194 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:31,368 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:31,455 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:33,535 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:35,734 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:35,897 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:38,097 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:40,323 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:40,540 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:42,750 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:44,840 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:44,841 - analyzer - INFO - 处理批次 7/10
+2026-05-23 14:18:44,919 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:47,106 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:49,281 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:49,451 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:51,624 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:53,811 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:53,988 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:56,073 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:58,258 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:18:58,339 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:00,504 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:02,678 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:02,837 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:05,018 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:07,187 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:07,188 - analyzer - INFO - 处理批次 8/10
+2026-05-23 14:19:07,363 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:09,535 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:11,624 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:11,707 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:13,867 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:16,047 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:16,223 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:18,422 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:20,622 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:20,793 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:22,990 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:25,231 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:25,425 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:27,633 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:29,723 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:29,723 - analyzer - INFO - 处理批次 9/10
+2026-05-23 14:19:29,891 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:31,978 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:34,156 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:34,354 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:36,538 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:38,736 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:38,939 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:41,136 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:43,316 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:43,478 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:45,654 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:47,837 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:48,015 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:50,192 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:52,362 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:52,363 - analyzer - INFO - 处理批次 10/10
+2026-05-23 14:19:52,529 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:54,701 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:56,877 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:57,052 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:19:59,231 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:20:01,429 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:20:01,626 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:20:03,797 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:20:05,980 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:20:06,161 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:20:08,341 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:20:10,522 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:20:10,524 - analyzer - INFO - 分析结果已保存到: output/analyzed_20260523_142010.json
+2026-05-23 14:20:10,524 - analyzer - INFO - 分析完成，成功 0 条，失败 0 条
+2026-05-23 14:24:49,207 - analyzer - INFO - 开始GLM-5.1分析...
+2026-05-23 14:24:49,208 - analyzer - INFO - 处理文件: data/processed/cleaned_20260523_141630.json
+2026-05-23 14:24:49,208 - analyzer - INFO - 处理批次 1/10
+2026-05-23 14:24:49,447 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:24:51,615 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:24:53,706 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:24:53,879 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:24:56,066 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:24:58,155 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:24:58,251 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:00,345 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:02,535 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:02,717 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:04,921 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:07,109 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:07,292 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:09,476 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:11,683 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:11,684 - analyzer - INFO - 处理批次 2/10
+2026-05-23 14:25:11,864 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:14,075 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:16,166 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:16,354 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:18,537 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:20,719 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:20,884 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:23,068 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:25,253 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:25,340 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:27,542 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:29,736 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:29,831 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:32,030 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:34,131 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:34,131 - analyzer - INFO - 处理批次 3/10
+2026-05-23 14:25:34,304 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:36,513 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:38,712 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:38,897 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:41,086 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:43,184 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:43,367 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:45,548 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:47,638 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:47,805 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:49,989 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:52,183 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:52,349 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:54,441 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:56,536 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:56,537 - analyzer - INFO - 处理批次 4/10
+2026-05-23 14:25:56,627 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:25:58,815 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:00,904 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:01,079 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:03,264 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:05,439 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:05,524 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:07,748 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:09,862 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:10,066 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:12,304 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:14,389 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:14,473 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:16,672 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:18,840 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:18,840 - analyzer - INFO - 处理批次 5/10
+2026-05-23 14:26:19,033 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:21,211 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:23,388 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:23,564 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:25,763 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:27,967 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:28,047 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:30,221 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:32,422 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:32,616 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:34,821 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:37,014 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:37,126 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:39,307 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:41,399 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:41,400 - analyzer - INFO - 处理批次 6/10
+2026-05-23 14:26:41,566 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:43,726 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:45,906 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:46,091 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:48,209 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:50,381 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:50,458 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:52,629 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:54,724 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:54,904 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:56,994 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:59,089 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:26:59,259 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:01,458 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:03,625 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:03,626 - analyzer - INFO - 处理批次 7/10
+2026-05-23 14:27:03,798 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:05,979 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:08,059 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:08,137 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:10,332 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:12,507 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:12,684 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:14,882 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:16,968 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:17,150 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:19,335 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:21,518 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:21,696 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:23,870 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:26,047 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:26,047 - analyzer - INFO - 处理批次 8/10
+2026-05-23 14:27:26,214 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:28,380 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:30,571 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:30,655 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:32,837 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:35,014 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:35,183 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:37,367 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:39,454 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:39,544 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:41,632 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:43,798 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:43,878 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:46,072 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:48,178 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:48,180 - analyzer - INFO - 处理批次 9/10
+2026-05-23 14:27:48,357 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:50,519 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:52,708 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:52,876 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:55,075 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:57,259 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:57,457 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:27:59,632 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:01,722 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:01,920 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:04,122 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:06,297 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:06,471 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:08,655 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:10,753 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:10,753 - analyzer - INFO - 处理批次 10/10
+2026-05-23 14:28:10,922 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:13,109 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:15,289 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:15,462 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:17,649 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:19,830 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:20,016 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:22,201 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:24,381 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:24,466 - analyzer - WARNING - API调用失败 (尝试 1/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:26,640 - analyzer - WARNING - API调用失败 (尝试 2/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:28,821 - analyzer - WARNING - API调用失败 (尝试 3/3): 404 Client Error: Not Found for url: https://open.bigmodel.cn/api/paas/v4
+2026-05-23 14:28:28,824 - analyzer - INFO - 分析结果已保存到: output/analyzed_20260523_142828.json
+2026-05-23 14:28:28,824 - analyzer - INFO - 分析完成，成功 0 条，失败 0 条
+2026-05-23 14:28:57,638 - analyzer - INFO - 开始GLM-5.1分析...
+2026-05-23 14:28:57,639 - analyzer - INFO - 处理文件: data/processed/cleaned_20260523_141630.json
+2026-05-23 14:28:57,639 - analyzer - INFO - 处理批次 1/10
+2026-05-23 14:29:44,884 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:30:04,221 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:35:30,646 - analyzer - INFO - 处理批次 2/10
+2026-05-23 14:35:52,483 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:37:17,961 - analyzer - INFO - 开始GLM-5.1分析...
+2026-05-23 14:37:17,961 - analyzer - INFO - 处理文件: data/processed/cleaned_20260523_141630.json
+2026-05-23 14:37:17,961 - analyzer - INFO - 处理批次 1/10
+2026-05-23 14:37:37,675 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:37:51,378 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:37:58,912 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:38:18,015 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:38:20,747 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:38:46,692 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:39:12,723 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:39:12,725 - analyzer - INFO - 处理批次 2/10
+2026-05-23 14:39:39,453 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:39:57,046 - analyzer - INFO - 处理批次 3/10
+2026-05-23 14:40:00,535 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:40:26,513 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:40:42,279 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:40:55,346 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:41:23,520 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:41:25,180 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:41:25,180 - analyzer - INFO - 处理批次 3/10
+2026-05-23 14:41:45,183 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:41:45,991 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:42:04,838 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:42:25,045 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:42:29,174 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:42:42,286 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:42:42,287 - analyzer - INFO - 处理批次 4/10
+2026-05-23 14:42:47,436 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:43:05,782 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:43:08,278 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:43:08,278 - analyzer - INFO - 处理批次 4/10
+2026-05-23 14:43:31,234 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:43:35,028 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:43:53,550 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:44:16,926 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:44:38,948 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:44:58,617 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:44:58,619 - analyzer - INFO - 处理批次 5/10
+2026-05-23 14:45:23,503 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:45:40,742 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:45:58,014 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:46:26,810 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:46:46,081 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:46:46,084 - analyzer - INFO - 处理批次 6/10
+2026-05-23 14:47:06,100 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:47:08,868 - analyzer - INFO - 处理批次 5/10
+2026-05-23 14:47:26,007 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:47:30,067 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:47:40,391 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:47:44,091 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:47:58,144 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:48:04,960 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:48:22,616 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:48:22,856 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:48:22,857 - analyzer - INFO - 处理批次 7/10
+2026-05-23 14:48:37,591 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:48:37,592 - analyzer - INFO - 处理批次 6/10
+2026-05-23 14:48:43,848 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:48:56,025 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:49:06,648 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:49:23,264 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:49:28,007 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:49:41,437 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:50:08,436 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:50:12,165 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:50:12,165 - analyzer - INFO - 处理批次 8/10
+2026-05-23 14:50:24,496 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:50:24,497 - analyzer - INFO - 处理批次 7/10
+2026-05-23 14:50:34,616 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:50:40,237 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:50:55,336 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:51:03,128 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:51:18,304 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:51:20,334 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:51:39,842 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:51:41,452 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:51:59,997 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:51:59,998 - analyzer - INFO - 处理批次 8/10
+2026-05-23 14:52:00,617 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:52:00,618 - analyzer - INFO - 处理批次 9/10
+2026-05-23 14:52:22,378 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:52:29,155 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:52:41,697 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:52:56,435 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:53:11,614 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:53:16,423 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:53:32,680 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:53:48,226 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:53:48,227 - analyzer - INFO - 处理批次 10/10
+2026-05-23 14:53:52,745 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:53:54,366 - analyzer - INFO - 开始GLM-5.1分析...
+2026-05-23 14:53:54,367 - analyzer - INFO - 处理文件: data/processed/cleaned_20260523_141630.json
+2026-05-23 14:53:54,367 - analyzer - INFO - 处理批次 1/10
+2026-05-23 14:54:00,953 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:54:12,670 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:54:12,670 - analyzer - INFO - 处理批次 9/10
+2026-05-23 14:54:28,938 - analyzer - ERROR - 解析响应失败: Extra data: line 1 column 2 (char 1)
+2026-05-23 14:54:37,573 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:54:44,147 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:54:58,692 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:55:01,869 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:55:01,872 - analyzer - INFO - 分析结果已保存到: output/analyzed_20260523_145501.json
+2026-05-23 14:55:01,872 - analyzer - INFO - 分析完成，成功 1 条，失败 0 条
+2026-05-23 14:55:16,220 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:55:29,905 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:55:54,278 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:55:54,278 - analyzer - INFO - 处理批次 10/10
+2026-05-23 14:56:10,486 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:56:11,099 - analyzer - INFO - 处理批次 2/10
+2026-05-23 14:56:30,955 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:56:49,896 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:57:07,648 - analyzer - ERROR - 解析响应失败: Expecting value: line 1 column 1 (char 0)
+2026-05-23 14:57:07,650 - analyzer - INFO - 分析结果已保存到: output/analyzed_20260523_145707.json
+2026-05-23 14:57:07,650 - analyzer - INFO - 分析完成，成功 0 条，失败 0 条
+2026-05-23 14:58:17,679 - analyzer - INFO - 处理批次 3/10
+2026-05-23 15:00:10,248 - analyzer - INFO - 处理批次 4/10
+2026-05-23 15:02:38,118 - analyzer - WARNING - API调用失败 (尝试 1/3): HTTPSConnectionPool(host='open.bigmodel.cn', port=443): Read timed out. (read timeout=120)
