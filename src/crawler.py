@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from config import config
 from src.schema import NewsItem, SourceType, CrawlerResult
-from src.utils import setup_logging, save_json, format_datetime, get_source_data_path
+from src.utils import setup_logging, save_json, save_text, format_datetime, get_source_data_path, get_raw_source_data_path
 
 logger = setup_logging("crawler")
 
@@ -34,6 +34,11 @@ class BaseCrawler:
         data = [item.dict() for item in news_items]
         file_path = get_source_data_path(self.source_name)
         return save_json(data, file_path)
+    
+    def save_raw_response(self, content: str, extension: str = "html") -> bool:
+        """保存原始响应内容"""
+        file_path = get_raw_source_data_path(self.source_name, extension)
+        return save_text(content, file_path)
 
 class RSSCrawler(BaseCrawler):
     """RSS订阅爬虫"""
@@ -47,7 +52,10 @@ class RSSCrawler(BaseCrawler):
                 response = await client.get(self.url, headers=headers)
                 response.raise_for_status()
                 
-                feed = feedparser.parse(response.text)
+                raw_content = response.text
+                self.save_raw_response(raw_content, "xml")
+                
+                feed = feedparser.parse(raw_content)
                 
                 news_items = []
                 for entry in feed.entries:
@@ -151,24 +159,30 @@ class HackerNewsCrawler(BaseCrawler):
         
         try:
             async with httpx.AsyncClient(timeout=self.timeout) as client:
-                # 获取top stories
                 top_stories_url = f"{self.url}topstories.json"
                 response = await client.get(top_stories_url)
                 response.raise_for_status()
-                top_story_ids = response.json()[:30]  # 获取前30条
+                
+                top_story_ids = response.json()[:30]
+                self.save_raw_response(response.text, "json")
                 
                 news_items = []
+                raw_items = []
                 for story_id in top_story_ids:
                     try:
                         story_url = f"{self.url}item/{story_id}.json"
                         story_response = await client.get(story_url)
                         story_data = story_response.json()
+                        raw_items.append(story_data)
                         
                         item = self._parse_story(story_data)
                         if item:
                             news_items.append(item)
                     except Exception as e:
                         logger.warning(f"解析故事失败 {story_id}: {e}")
+                
+                if raw_items:
+                    self.save_raw_response(json.dumps(raw_items, ensure_ascii=False), "json")
                 
                 logger.info(f"成功抓取 {len(news_items)} 条新闻")
                 return CrawlerResult(

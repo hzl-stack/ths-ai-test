@@ -41,14 +41,29 @@ def save_json(data: Any, file_path: str) -> bool:
     try:
         path = Path(file_path)
         path.parent.mkdir(parents=True, exist_ok=True)
-        
+
         with open(file_path, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=2, default=json_serializer)
-        
+
         return True
     except Exception as e:
         logger = setup_logging()
         logger.error(f"保存JSON文件失败: {e}")
+        return False
+
+def save_text(content: str, file_path: str) -> bool:
+    """保存文本内容到文件"""
+    try:
+        path = Path(file_path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+
+        with open(file_path, 'w', encoding='utf-8') as f:
+            f.write(content)
+
+        return True
+    except Exception as e:
+        logger = setup_logging()
+        logger.error(f"保存文本文件失败: {e}")
         return False
 
 def load_json(file_path: str) -> Any:
@@ -115,6 +130,13 @@ def get_source_data_path(source_name: str) -> str:
     """获取原始抓取数据保存路径"""
     filename = get_data_filename(source_name)
     return os.path.join(config.paths.source_data, filename)
+
+def get_raw_source_data_path(source_name: str, extension: str = "html") -> str:
+    """获取原始响应数据保存路径"""
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    sanitized_name = sanitize_filename(source_name)
+    filename = f"{sanitized_name}_raw_{timestamp}.{extension}"
+    return os.path.join(config.paths.source_data, "raw", filename)
 
 def deduplicate_by_title(items: List[Dict[str, Any]], threshold: float = 0.85) -> List[Dict[str, Any]]:
     """根据标题去重"""
