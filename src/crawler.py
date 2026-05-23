@@ -43,7 +43,7 @@ class RSSCrawler(BaseCrawler):
         
         try:
             headers = {'User-Agent': self.user_agent}
-            async with httpx.AsyncClient(timeout=self.timeout) as client:
+            async with httpx.AsyncClient(timeout=self.timeout, follow_redirects=True) as client:
                 response = await client.get(self.url, headers=headers)
                 response.raise_for_status()
                 

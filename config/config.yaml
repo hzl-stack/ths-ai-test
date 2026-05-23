@@ -56,12 +56,12 @@ data_sources:
     qbitai:
       name: "量子位"
       type: "media"
-      url: "https://www.qbitai.com/rss"
+      url: "https://www.qbitai.com/feed"
       enabled: true
     arxiv_cs_ai:
       name: "arXiv cs.AI"
       type: "official"
-      url: "https://arxiv.org/rss/cs.AI"
+      url: "http://export.arxiv.org/rss/cs.AI"
       enabled: true
     hacker_news:
       name: "Hacker News"
@@ -71,5 +71,5 @@ data_sources:
     techcrunch_ai:
       name: "TechCrunch AI"
       type: "aggregate"
-      url: "https://techcrunch.com/category/artificial-intelligence/feed"
+      url: "https://techcrunch.com/category/artificial-intelligence/feed/"
       enabled: true

@@ -54,8 +54,8 @@ async def main():
     if args.analyze:
         logger.info("开始AI分析...")
         try:
-            from src.analyzer import NewsAnalyzer
-            analyzer = NewsAnalyzer()
+            from src.analyzer import GLMAnalyzer
+            analyzer = GLMAnalyzer()
             analyzer.process_all()
             logger.info("✅ AI分析完成")
         except Exception as e:

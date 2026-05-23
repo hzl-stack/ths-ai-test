@@ -1,0 +1,222 @@
+{
+  "analyzed_at": "2026-05-23T13:47:25.831559",
+  "total_count": 8,
+  "success_count": 8,
+  "failed_count": 0,
+  "results": [
+    {
+      "original": {
+        "title": "OpenAI发布GPT-5，性能提升300%",
+        "content": "OpenAI今日正式发布GPT-5大型语言模型，声称在各项基准测试中性能提升300%，支持多模态理解和推理能力大幅增强。",
+        "source": "TechCrunch AI",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/openai-gpt5-release",
+        "published_at": "2026-05-23T11:47:25.831526",
+        "extracted_at": "2026-05-23T13:47:25.831533"
+      },
+      "summary": "OpenAI今日正式发布GPT-5大型语言模型，声称在各项基准测试中性能提升300%，支持多模态理解和推理能力大幅增强。...",
+      "keywords": [
+        "OpenAI发布GPT-5",
+        "性能提升300%",
+        "AI",
+        "大模型"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 5,
+      "related_companies": [
+        "TechCrunch AI"
+      ],
+      "related_products": [
+        "AI模型"
+      ]
+    },
+    {
+      "original": {
+        "title": "谷歌DeepMind推出新一代AlphaGo Zero",
+        "content": "谷歌DeepMind宣布推出新一代AlphaGo Zero，采用全新的自监督学习架构，在围棋、国际象棋等领域达到超越人类的水平。",
+        "source": "量子位",
+        "source_type": "media",
+        "url": "https://www.qbitai.com/google-deepmind-alphago",
+        "published_at": "2026-05-23T08:47:25.831535",
+        "extracted_at": "2026-05-23T13:47:25.831536"
+      },
+      "summary": "谷歌DeepMind宣布推出新一代AlphaGo Zero，采用全新的自监督学习架构，在围棋、国际象棋等领域达到超越人类的水平。...",
+      "keywords": [
+        "谷歌DeepMind推出新一代AlphaGo Zero",
+        "AI",
+        "大模型"
+      ],
+      "category": "产品发布",
+      "sentiment": "negative",
+      "importance": 5,
+      "related_companies": [
+        "量子位"
+      ],
+      "related_products": [
+        "AI模型"
+      ]
+    },
+    {
+      "original": {
+        "title": "微软宣布AI Copilot全面整合Office 365",
+        "content": "微软宣布将AI助手Copilot全面整合到Office 365套件中，包括Word、Excel、PowerPoint等应用，提升办公效率。",
+        "source": "TechCrunch AI",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/microsoft-copilot-office365",
+        "published_at": "2026-05-23T05:47:25.831537",
+        "extracted_at": "2026-05-23T13:47:25.831538"
+      },
+      "summary": "微软宣布将AI助手Copilot全面整合到Office 365套件中，包括Word、Excel、PowerPoint等应用，提升办公效率。...",
+      "keywords": [
+        "微软宣布AI Copilot全面整合Office 365",
+        "AI",
+        "大模型"
+      ],
+      "category": "政策监管",
+      "sentiment": "neutral",
+      "importance": 4,
+      "related_companies": [
+        "TechCrunch AI"
+      ],
+      "related_products": [
+        "AI模型"
+      ]
+    },
+    {
+      "original": {
+        "title": "国产大模型GLM-5.1发布，参数规模达1.2万亿",
+        "content": "智谱AI正式发布GLM-5.1大模型，参数规模达到1.2万亿，支持多语言理解和代码生成，性能达到国际领先水平。",
+        "source": "量子位",
+        "source_type": "media",
+        "url": "https://www.qbitai.com/glm-51-release",
+        "published_at": "2026-05-23T10:47:25.831539",
+        "extracted_at": "2026-05-23T13:47:25.831540"
+      },
+      "summary": "智谱AI正式发布GLM-5.1大模型，参数规模达到1.2万亿，支持多语言理解和代码生成，性能达到国际领先水平。...",
+      "keywords": [
+        "国产大模型GLM-5.1发布",
+        "参数规模达1.2万亿",
+        "AI",
+        "大模型"
+      ],
+      "category": "资本市场",
+      "sentiment": "positive",
+      "importance": 4,
+      "related_companies": [
+        "量子位"
+      ],
+      "related_products": [
+        "AI模型"
+      ]
+    },
+    {
+      "original": {
+        "title": "欧盟AI法案正式生效，严格监管生成式AI",
+        "content": "欧盟AI法案正式生效，对生成式AI实施严格监管，要求企业披露AI训练数据来源，确保算法透明度。",
+        "source": "Hacker News",
+        "source_type": "aggregate",
+        "url": "https://news.ycombinator.com/item?id=12345",
+        "published_at": "2026-05-23T07:47:25.831540",
+        "extracted_at": "2026-05-23T13:47:25.831541"
+      },
+      "summary": "欧盟AI法案正式生效，对生成式AI实施严格监管，要求企业披露AI训练数据来源，确保算法透明度。...",
+      "keywords": [
+        "欧盟AI法案正式生效",
+        "严格监管生成式AI",
+        "AI",
+        "大模型"
+      ],
+      "category": "人物动态",
+      "sentiment": "negative",
+      "importance": 3,
+      "related_companies": [
+        "Hacker News"
+      ],
+      "related_products": [
+        "AI模型"
+      ]
+    },
+    {
+      "original": {
+        "title": "英伟达发布新一代GPU H200，AI训练速度提升2倍",
+        "content": "英伟达发布新一代Hopper架构GPU H200，采用HBM3e内存，AI训练速度相比上一代提升2倍。",
+        "source": "TechCrunch AI",
+        "source_type": "aggregate",
+        "url": "https://techcrunch.com/nvidia-h200-gpu",
+        "published_at": "2026-05-23T03:47:25.831542",
+        "extracted_at": "2026-05-23T13:47:25.831543"
+      },
+      "summary": "英伟达发布新一代Hopper架构GPU H200，采用HBM3e内存，AI训练速度相比上一代提升2倍。...",
+      "keywords": [
+        "英伟达发布新一代GPU H200",
+        "AI训练速度提升2倍",
+        "AI",
+        "大模型"
+      ],
+      "category": "其他",
+      "sentiment": "neutral",
+      "importance": 3,
+      "related_companies": [
+        "TechCrunch AI"
+      ],
+      "related_products": [
+        "AI模型"
+      ]
+    },
+    {
+      "original": {
+        "title": "Meta开源Llama 3，支持商业使用",
+        "content": "Meta宣布开源Llama 3大型语言模型，支持商业使用，参数规模达700亿，性能接近GPT-4水平。",
+        "source": "Hacker News",
+        "source_type": "aggregate",
+        "url": "https://news.ycombinator.com/item?id=67890",
+        "published_at": "2026-05-23T01:47:25.831544",
+        "extracted_at": "2026-05-23T13:47:25.831545"
+      },
+      "summary": "Meta宣布开源Llama 3大型语言模型，支持商业使用，参数规模达700亿，性能接近GPT-4水平。...",
+      "keywords": [
+        "Meta开源Llama 3",
+        "支持商业使用",
+        "AI",
+        "大模型"
+      ],
+      "category": "技术突破",
+      "sentiment": "positive",
+      "importance": 2,
+      "related_companies": [
+        "Hacker News"
+      ],
+      "related_products": [
+        "AI模型"
+      ]
+    },
+    {
+      "original": {
+        "title": "阿里巴巴达摩院发布通义千问2.0",
+        "content": "阿里巴巴达摩院发布通义千问2.0大模型，在多轮对话、逻辑推理等方面有显著提升，已在阿里云全面上线。",
+        "source": "量子位",
+        "source_type": "media",
+        "url": "https://www.qbitai.com/alibaba-tongyi-20",
+        "published_at": "2026-05-22T22:47:25.831546",
+        "extracted_at": "2026-05-23T13:47:25.831547"
+      },
+      "summary": "阿里巴巴达摩院发布通义千问2.0大模型，在多轮对话、逻辑推理等方面有显著提升，已在阿里云全面上线。...",
+      "keywords": [
+        "阿里巴巴达摩院发布通义千问2.0",
+        "AI",
+        "大模型"
+      ],
+      "category": "产品发布",
+      "sentiment": "negative",
+      "importance": 2,
+      "related_companies": [
+        "量子位"
+      ],
+      "related_products": [
+        "AI模型"
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,30 @@
+2026-05-23 13:42:09,461 - main - INFO - 开始数据抓取...
+2026-05-23 13:42:19,311 - main - ERROR - ❌ qbitai: 抓取失败 - Redirect response '301 Moved Permanently' for url 'https://www.qbitai.com/rss'
+Redirect location: 'https://www.qbitai.com/feed'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-05-23 13:42:19,311 - main - ERROR - ❌ arxiv_cs_ai: 抓取失败 - Redirect response '302 Found' for url 'https://arxiv.org/rss/cs.AI'
+Redirect location: 'http://export.arxiv.org/rss/cs.AI'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/302
+2026-05-23 13:42:19,311 - main - INFO - ✅ hacker_news: 成功抓取 8 条新闻
+2026-05-23 13:42:19,311 - main - ERROR - ❌ techcrunch_ai: 抓取失败 - Redirect response '301 Moved Permanently' for url 'https://techcrunch.com/category/artificial-intelligence/feed'
+Redirect location: 'https://techcrunch.com/category/artificial-intelligence/feed/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301
+2026-05-23 13:42:19,311 - main - INFO - 任务完成
+2026-05-23 13:43:25,654 - main - INFO - 开始数据抓取...
+2026-05-23 13:43:39,224 - main - INFO - ✅ qbitai: 成功抓取 10 条新闻
+2026-05-23 13:43:39,225 - main - INFO - ✅ arxiv_cs_ai: 成功抓取 0 条新闻
+2026-05-23 13:43:39,225 - main - INFO - ✅ hacker_news: 成功抓取 8 条新闻
+2026-05-23 13:43:39,225 - main - INFO - ✅ techcrunch_ai: 成功抓取 20 条新闻
+2026-05-23 13:43:39,225 - main - INFO - 任务完成
+2026-05-23 13:43:50,781 - main - INFO - 开始数据清洗...
+2026-05-23 13:43:50,783 - main - ERROR - 清洗过程发生错误: name 'Optional' is not defined
+2026-05-23 13:43:50,783 - main - INFO - 任务完成
+2026-05-23 13:44:11,074 - main - INFO - 开始数据清洗...
+2026-05-23 13:44:11,080 - main - INFO - ✅ 数据清洗完成
+2026-05-23 13:44:11,080 - main - INFO - 任务完成
+2026-05-23 13:44:20,439 - main - INFO - 开始AI分析...
+2026-05-23 13:46:14,067 - main - INFO - ✅ AI分析完成
+2026-05-23 13:46:14,068 - main - INFO - 任务完成
+2026-05-23 13:47:32,943 - main - INFO - 开始生成日报...
+2026-05-23 13:47:33,160 - main - INFO - ✅ 日报生成完成
+2026-05-23 13:47:33,160 - main - INFO - 任务完成
